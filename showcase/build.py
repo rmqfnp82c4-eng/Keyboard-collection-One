@@ -59,13 +59,21 @@ ALIAS = {
     "GMK Skeletor R2": "GMK Skeletor (2nd)",
     "GMK Black Snail (Red Cyrillic)": "GMK Black Snail",
 }
+# Renders for sets without own photos: showcase/renders.json {id: [file, source, url]}
+RENDERS = {int(k): v for k, v in json.load(open(os.path.join(ROOT, "showcase/renders.json"), encoding="utf-8")).items()}
+PROFILE = {"GMK SUSU": "MTNU", "GMK Foundation": "MTNU"}
 gmk = []
 for kid, n, s in re.findall(r'id: (\d+), name: "([^"]+)", status: "([a-z_]+)"', kc_block):
     on = [k for k in items if k["keycaps"] and ALIAS.get(k["keycaps"], k["keycaps"]) == n]
     gmk.append({"id": int(kid), "name": n, "status": s,
                 "on": [{"id": k["id"], "name": k["name"], "switchType": k["switchType"], "format": k["format"]} for k in on],
                 "cover": next((k["cover"] for k in on if k["cover"]), None),
-                "photos": next((k["photos"] for k in on if k["photos"]), [])})
+                "photos": next((k["photos"] for k in on if k["photos"]), []),
+                "profile": PROFILE.get(n, "CYL")})
+    g = gmk[-1]
+    r = RENDERS.get(g["id"])
+    if not g["cover"] and r:
+        g["cover"], g["photos"], g["render"] = r[0], [r[0]], {"source": r[1], "url": r[2]}
 with open(os.path.join(ROOT, "showcase/data.js"), "w", encoding="utf-8") as f:
     f.write("window.COLLECTION = " + json.dumps({"keyboards": items, "keycaps": gmk}, ensure_ascii=False, indent=1) + ";\n")
 print(len(items), "keyboards,", sum(1 for i in items if i["cover"]), "with covers;", len(gmk), "keycaps")

@@ -33,11 +33,12 @@
       statusLabel: GMK_STATUS[c.status] || c.status,
       lcdSub: on.length ? `на ${onNames}` : GMK_STATUS[c.status],
       bits: on.length ? [`на ${onNames}`] : [],
-      meta: ['Cherry profile', GMK_STATUS[c.status]].filter(Boolean).join(' · '),
+      meta: [c.profile === 'MTNU' ? 'MTNU profile' : 'Cherry profile', GMK_STATUS[c.status], c.render ? `рендер: ${c.render.source}` : ''].filter(Boolean).join(' · '),
+      render: c.render || null,
       cat: `GMK · №${String(c.id).padStart(3, '0')}`,
-      tracks: [['Сет', c.name], ['Профиль', 'Cherry'], ['Материал', 'ABS doubleshot'], ['Статус', GMK_STATUS[c.status]],
+      tracks: [['Сет', c.name], ['Профиль', c.profile === 'MTNU' ? 'MTNU' : 'Cherry (CYL)'], ['Материал', c.profile === 'MTNU' ? 'PBT doubleshot' : 'ABS doubleshot'], ['Статус', GMK_STATUS[c.status]],
         ['Стоит на', onNames || '—'], ['Свитчи', on.map((k) => k.switchType).filter(Boolean).join(', ') || '—']],
-      sleeve: { kicker: 'Cherry profile · ABS', stamp: { gb: 'GROUP BUY', in_box: 'IN BOX', on_keyboard: 'ON BOARD' }[c.status] || '', kind: 'gmk', dark: c.status === 'gb' },
+      sleeve: { kicker: c.profile === 'MTNU' ? 'MTNU profile · PBT' : 'Cherry profile · ABS', stamp: { gb: 'GROUP BUY', in_box: 'IN BOX', on_keyboard: 'ON BOARD' }[c.status] || '', kind: 'gmk', dark: c.status === 'gb' },
       text: [c.name, onNames].join(' ').toLowerCase(),
     };
   });
@@ -128,8 +129,9 @@
     const n = it.photos.length;
     return `<div class="back-head"><div class="back-title">${esc(it.title)}</div><div class="back-cat">${esc(it.cat)}</div></div>
       <ol class="tracks">${it.tracks.map((r, i) => `<li><span class="n">${i + 1}.</span><span class="k">${r[0]}</span><span class="v">${esc(r[1] || '—')}</span></li>`).join('')}</ol>
-      <div class="back-foot"><small>${n ? plural(n, ['фотография', 'фотографии', 'фотографий']) : 'Фото пока нет'}</small>
-      <button class="aqua-btn" data-gallery="${it.key}" ${n ? '' : 'disabled'}>Смотреть фото</button></div>`;
+      ${it.render ? `<div class="back-src">Рендер, не моё фото: <a href="${esc(it.render.url)}" target="_blank" rel="noopener">${esc(it.render.source)}</a></div>` : ''}
+      <div class="back-foot"><small>${it.render ? 'Официальный рендер' : n ? plural(n, ['фотография', 'фотографии', 'фотографий']) : 'Фото пока нет'}</small>
+      <button class="aqua-btn" data-gallery="${it.key}" ${n ? '' : 'disabled'}>${it.render ? 'Смотреть рендер' : 'Смотреть фото'}</button></div>`;
   }
   const nodes = new Map();
   ALL.forEach((k) => {
@@ -282,7 +284,7 @@
     const b = e.target.closest('.aqua-btn');
     if (b && !b.disabled) { e.stopPropagation(); const k = ALL.find((x) => x.key === b.dataset.gallery); openHud(k, 0); }
   });
-  flow.addEventListener('pointerup', (e) => { if (e.target.closest('.aqua-btn')) e.stopPropagation(); }, true);
+  flow.addEventListener('pointerup', (e) => { if (e.target.closest('.aqua-btn, .back-src a')) e.stopPropagation(); }, true);
 
   // scrollbar track
   const track = $('scTrack');
