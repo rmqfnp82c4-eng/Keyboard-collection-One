@@ -19,6 +19,17 @@ photos = {}
 for m in re.finditer(r'^\s+"([^"]+)": \[(.*?)\],?\s*$', photos_ts, re.M):
     photos[m.group(1)] = re.findall(r'"([^"]+)"', m.group(2))
 
+# Обложка витрины, если первое фото каталога — деталь (шильдик, кейс, модель).
+# Порядок фото в каталоге не меняется. Ключ — photoFolder, значение — имя файла без .jpg.
+COVER_PICK = {
+    "Neo Ergo": "Neo Ergo (10)",
+    "Class60": "MMClass60 (3)",
+    "F1-8X V2": "Geon F1-8X V2 (7)",
+    "Navi70": "Navi70",
+    "Corsa65": "Corsa65 (2)",
+    "Frog Mini": "Frog Mini (10)",
+}
+
 out_dir = os.path.join(ROOT, "showcase/covers"); os.makedirs(out_dir, exist_ok=True)
 items = []
 for r in rows:
@@ -28,9 +39,10 @@ for r in rows:
     k["photos"] = [f"../Photos/{k['photoFolder']}/{f}.jpg" for f in files]
     k["cover"] = None
     if files:
-        src = os.path.join(ROOT, "Photos", k["photoFolder"], files[0] + ".jpg")
+        first = COVER_PICK.get(k["photoFolder"]) if COVER_PICK.get(k["photoFolder"]) in files else files[0]
+        src = os.path.join(ROOT, "Photos", k["photoFolder"], first + ".jpg")
         dst = os.path.join(out_dir, f"{k['id']}.jpg")
-        if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
+        if k["photoFolder"] in COVER_PICK or not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
             im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
             im = ImageOps.fit(im, (960, 720), Image.LANCZOS)
             im.save(dst, quality=84, optimize=True, progressive=True)

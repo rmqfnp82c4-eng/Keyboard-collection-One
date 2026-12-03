@@ -1,5 +1,7 @@
 # KeebTracker — Keyboard Collection Dashboard
 
+Главная — витрина Cover Flow (`showcase/`), дашборд — «Каталог» (`catalog.html`).
+
 Дашборд для отслеживания коллекции механических клавиатур: 36 клавиатур, 53 набора GMK кейкапов, 80 свитчей.
 
 ## Онлайн-версия (GitHub Pages)
@@ -53,7 +55,9 @@ npm run dev
 ## Структура
 
 ```
-├── index.html          # Статический билд (GitHub Pages)
+├── index.html          # Главная: переход на витрину (showcase/), старые ссылки #/… ведут в каталог
+├── catalog.html        # Статический билд дашборда (каталог)
+├── showcase/           # Витрина Cover Flow; данные и обложки: python3 showcase/build.py
 ├── assets/             # CSS + JS бандл
 ├── Photos/             # Фотографии клавиатур (28 папок)
 ├── dashboard-src/      # Полный исходный код
