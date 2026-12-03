@@ -734,7 +734,7 @@ window.COLLECTION = {
    "id": 46,
    "name": "Geonworks W1-AT",
    "color": "Navy",
-   "keycaps": "GMK Blue Alert",
+   "keycaps": "GMK Blue Alert R2",
    "switchType": "Cherry MX2A Brown",
    "photoFolder": "W1-AT",
    "status": "built",
@@ -1506,7 +1506,7 @@ window.COLLECTION = {
   },
   {
    "id": 26,
-   "name": "GMK Blue Alert",
+   "name": "GMK Blue Alert R2",
    "status": "on_keyboard",
    "on": [
     {
