@@ -129,7 +129,7 @@
     const n = it.photos.length;
     return `<div class="back-head"><div class="back-title">${esc(it.title)}</div><div class="back-cat">${esc(it.cat)}</div></div>
       <ol class="tracks">${it.tracks.map((r, i) => `<li><span class="n">${i + 1}.</span><span class="k">${r[0]}</span><span class="v">${esc(r[1] || '—')}</span></li>`).join('')}</ol>
-      ${it.render ? `<div class="back-src">Рендер, не моё фото: <a href="${esc(it.render.url)}" target="_blank" rel="noopener">${esc(it.render.source)}</a></div>` : ''}
+      ${it.render ? `<div class="back-src">Рендер, не моё фото: ${it.render.url ? `<a href="${esc(it.render.url)}" target="_blank" rel="noopener">${esc(it.render.source)}</a>` : esc(it.render.source)}</div>` : ''}
       <div class="back-foot"><small>${it.render ? 'Официальный рендер' : n ? plural(n, ['фотография', 'фотографии', 'фотографий']) : 'Фото пока нет'}</small>
       <button class="aqua-btn" data-gallery="${it.key}" ${n ? '' : 'disabled'}>${it.render ? 'Смотреть рендер' : 'Смотреть фото'}</button></div>`;
   }

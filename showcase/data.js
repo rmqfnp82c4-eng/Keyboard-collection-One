@@ -2223,9 +2223,15 @@ window.COLLECTION = {
    "name": "GMK Cero1",
    "status": "gb",
    "on": [],
-   "cover": null,
-   "photos": [],
-   "profile": "CYL"
+   "cover": "gmk/72.jpg",
+   "photos": [
+    "gmk/72.jpg"
+   ],
+   "profile": "CYL",
+   "render": {
+    "source": "MANU, закрытый канал дизайнера",
+    "url": ""
+   }
   },
   {
    "id": 73,
