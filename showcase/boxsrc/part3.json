@@ -1,0 +1,163 @@
+{
+ "3": {
+  "type": "draw",
+  "source": "GMK Parcel (biip), Geekhack GB / NovelKeys",
+  "url": "https://geekhack.org/index.php?topic=112613.0",
+  "base": "#eeeef0",
+  "accent": "#d9333f",
+  "note": "белая база, красные+navy акценты (конверт); фото коробки не нашёл"
+ },
+ "7": {
+  "type": "draw",
+  "source": "NovelKeys / iLumkb (GMK Striker 2)",
+  "url": "https://ilumkb.com/products/instock-gmk-striker-2",
+  "base": "#2b4a80",
+  "accent": "#e6e6e6",
+  "note": "синие (navy) клавиши, белые легенды; R2"
+ },
+ "11": {
+  "type": "draw",
+  "source": "Geekhack IC / Switchkeys (GMK Terror Below)",
+  "url": "https://geekhack.org/index.php?topic=113141.0",
+  "base": "#0f2520",
+  "accent": "#3fd7b0",
+  "note": "чёрно-зелёная база, мятные/зелёные легенды и акценты"
+ },
+ "15": {
+  "type": "draw",
+  "source": "Keycaps Info (matrixzj) — Pulse, Mitolet kit",
+  "url": "https://matrixzj.github.io/docs/gmk-keycaps/Pulse/",
+  "base": "#1b1b1d",
+  "accent": "#22c4c4",
+  "note": "Pulse base: чёрные алфы, бирюзовые моды (Drop)"
+ },
+ "19": {
+  "type": "draw",
+  "source": "Geekhack IC (GMK Fright Club Vol.1)",
+  "url": "https://geekhack.org/index.php?topic=118089.0",
+  "base": "#6e7070",
+  "accent": "#f2a64a",
+  "note": "серая база; акценты оранжевый/лайм/лиловый; баннер в стиле комикса (оранжевый) — не коробка"
+ },
+ "23": {
+  "type": "draw",
+  "source": "Geekhack GB / zFrontier (GMK Baltic)",
+  "url": "https://geekhack.org/index.php?topic=110598.0",
+  "base": "#078571",
+  "accent": "#f0c419",
+  "note": "бирюзово-зелёная база, жёлтые акценты"
+ },
+ "27": {
+  "type": "draw",
+  "source": "Geekhack IC / nopunin10did.com (GMK CYL Prussian Blue)",
+  "url": "https://geekhack.org/index.php?topic=115495.0",
+  "base": "#1e3a44",
+  "accent": "#ece6d6",
+  "note": "база RAL 230 20 20 (прусская синь), легенды GMK CP (белые)"
+ },
+ "31": {
+  "type": "draw",
+  "source": "Proto[Typist] GB (GMK CYL Rubrehose)",
+  "url": "https://prototypist.net/products/group-buy-gmk-cyl-rubrehose",
+  "base": "#d8d6c8",
+  "accent": "#22a7d8",
+  "note": "бежево-серая ретро база, голубые и многоцветные акценты"
+ },
+ "35": {
+  "type": "draw",
+  "source": "zFrontier / Geekhack (GMK Monokai Material)",
+  "url": "https://en.zfrontier.com/products/in-stock-gmk-monokai-material",
+  "base": "#2f363b",
+  "accent": "#e1e1e1",
+  "note": "тёмно-серая база, светлые легенды + цветные (Monokai) акценты"
+ },
+ "40": {
+  "type": "draw",
+  "source": "Geekhack GB (GMK Masterpiece)",
+  "url": "https://geekhack.org/index.php?topic=106068.0",
+  "base": "#2f74a5",
+  "accent": "#f0f0ea",
+  "note": "синие клавиши, белые легенды; не уточнено R1 или R2 — цвета одинаковы"
+ },
+ "44": {
+  "type": "draw",
+  "source": "Geekhack GB (GMK Oblivion V3.1)",
+  "url": "https://geekhack.org/index.php?topic=113224.0",
+  "base": "#4e5151",
+  "accent": "#e8442e",
+  "note": "серая база (Oblivion), красный акцент (git-лого); ревизия не уточнена"
+ },
+ "49": {
+  "type": "draw",
+  "source": "Geekhack GB (GMK CYL Windbreaker)",
+  "url": "https://geekhack.org/index.php?topic=125849.0",
+  "base": "#d161a5",
+  "accent": "#9be37a",
+  "note": "яркий мультицвет: розовый/зелёный/фиолетовый/бирюзовый"
+ },
+ "53": {
+  "type": "draw",
+  "source": "Geekhack GB (GMK CYL Combobreaker)",
+  "url": "https://geekhack.org/index.php?topic=126536.0",
+  "base": "#c7bfb1",
+  "accent": "#e8459b",
+  "note": "бежево-серая ретро база, розовые акценты"
+ },
+ "57": {
+  "type": "photo",
+  "file": "boxsrc/57.jpg",
+  "source": "Geekhack IC (GMK CYL Prussian Alert, Oblotzky) — box dieline",
+  "url": "https://geekhack.org/index.php?topic=122534.0",
+  "base": "#141414",
+  "accent": "#2a7f96",
+  "note": "официальная развёртка (dieline) коробки, не фото; сам сет: светло-серые клавиши + prussian blue"
+ },
+ "61": {
+  "type": "draw",
+  "source": "Geekhack IC (GMK Red Samurai)",
+  "url": "https://geekhack.org/index.php?topic=89970.0",
+  "base": "#712f41",
+  "accent": "#c9a46a",
+  "note": "бордово-красные алфы, тёмно-серые моды, золотые акценты; ревизия (R1/R2) не уточнена"
+ },
+ "65": {
+  "type": "draw",
+  "source": "Geekhack IC (GMK Sumi)",
+  "url": "https://geekhack.org/index.php?topic=104469.0",
+  "base": "#1c1a22",
+  "accent": "#d9262c",
+  "note": "чёрная база, белые легенды/моды, красный акцент"
+ },
+ "70": {
+  "type": "draw",
+  "source": "NovelKeys (GMK CYL Awaken)",
+  "url": "https://novelkeys.com/products/gmk-cyl-awaken-keycaps",
+  "base": "#1b2233",
+  "accent": "#f2d33a",
+  "note": "тёмно-синяя база, жёлтые легенды"
+ },
+ "75": {
+  "type": "draw",
+  "source": "CannonKeys (GMK Shanshui)",
+  "url": "https://cannonkeys.com/products/gmk-shanshui-keycaps",
+  "base": "#1a1b1d",
+  "accent": "#e8e6e0",
+  "note": "чёрная база, белые легенды, красный акцент-печать"
+ },
+ "79": {
+  "type": "draw",
+  "source": "iLumkb / Proto[Typist] (GMK Agent 01)",
+  "url": "https://ilumkb.com/products/gmk-cyl-agent01",
+  "base": "#e9eae8",
+  "accent": "#d32f2f",
+  "note": "белые/серые алфы, чёрные моды, красный акцент"
+ },
+ "84": {
+  "type": "draw",
+  "source": "Proto[Typist] / CannonKeys (GMK CYL Spark)",
+  "url": "https://prototypist.net/products/in-stock-gmk-cyl-spark",
+  "base": "#e2b24a",
+  "accent": "#c8261f",
+  "note": "жёлто-золотая база, красные и чёрные акценты"
+ }
+}

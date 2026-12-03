@@ -1,0 +1,166 @@
+{
+ "4": {
+  "type": "draw",
+  "source": "Deskhero / Geekhack GB thread (renders)",
+  "url": "https://geekhack.org/index.php?topic=119704.0",
+  "base": "#4b4b9a",
+  "accent": "#d4b4f0",
+  "note": "фото коробки не найдено; индиго-фиолетовый с сиреневыми легендами, акценты красный/жёлтый/зелёный/синий"
+ },
+ "8": {
+  "type": "photo",
+  "file": "boxsrc/8.jpg",
+  "source": "Omnitype",
+  "url": "https://omnitype.com/products/gmk-dualshot-2-keycaps",
+  "base": "#55585b",
+  "accent": "#e2413b",
+  "note": "фото коробки Dualshot 2 (Katakana Edition) в плёнке, на столе; тёмно-серая графика, жёлтое лого"
+ },
+ "12": {
+  "type": "draw",
+  "source": "ProtoTypist (renders)",
+  "url": "https://prototypist.net/products/group-buy-gmk-cyl-royal-cadet",
+  "base": "#5a4572",
+  "accent": "#c9bde0",
+  "note": "фото коробки не найдено; фиолетовый с сиреневыми легендами"
+ },
+ "16": {
+  "type": "draw",
+  "source": "ProtoTypist (renders)",
+  "url": "https://prototypist.net/products/in-stock-gmk-cyl-nuclear-data-r2-keyset",
+  "base": "#2c5b3c",
+  "accent": "#ff6a13",
+  "note": "фото коробки не найдено; тёмно-зелёный, белые легенды, оранжевый акцент"
+ },
+ "20": {
+  "type": "draw",
+  "source": "Keycaps Info (matrixzj) render",
+  "url": "https://matrixzj.github.io/docs/gmk-keycaps/Skeletor-R1/",
+  "base": "#79d5e2",
+  "accent": "#5e3a8c",
+  "note": "фото коробки не найдено (2016, стандартная упаковка GMK); голубой (TU2) + фиолетовый (DY)"
+ },
+ "24": {
+  "type": "draw",
+  "source": "NovelKeys (renders)",
+  "url": "https://novelkeys.com/products/gmk-cyl-gurokawa-keycaps",
+  "base": "#e3e0ea",
+  "accent": "#a6e3c6",
+  "note": "фото коробки не найдено; бледно-лавандовый с мятными и розовыми акцентами"
+ },
+ "28": {
+  "type": "draw",
+  "source": "zFrontier / Deskhero (renders)",
+  "url": "https://en.zfrontier.com/products/en-route-gmk-higanbana",
+  "base": "#231919",
+  "accent": "#a8201f",
+  "note": "фото коробки не найдено; чёрный с красным"
+ },
+ "32": {
+  "type": "draw",
+  "source": "Keycaps Info (matrixzj) Mitolet kit",
+  "url": "https://matrixzj.github.io/docs/gmk-keycaps/Pulse/",
+  "base": "#4a1a8a",
+  "accent": "#4fb7bb",
+  "note": "фото коробки не найдено; Mitolet-кит: фиолетовые клавиши с бирюзовыми легендами"
+ },
+ "36": {
+  "type": "draw",
+  "source": "ProtoTypist / Geekhack (renders)",
+  "url": "https://prototypist.net/products/in-stock-gmk-chaos-theory-keyset",
+  "base": "#e6e8ec",
+  "accent": "#d65fc6",
+  "note": "фото коробки не найдено; белые алфы, тёмные моды, розово-мятные акценты"
+ },
+ "41": {
+  "type": "draw",
+  "source": "NovelKeys / Oblotzky (renders)",
+  "url": "https://novelkeys.com/products/gmk-cyl-metropolis-r2-keycaps",
+  "base": "#1d2930",
+  "accent": "#4fd1b0",
+  "note": "фото коробки не найдено; тёмно-синий/чёрный, бирюзовый + красный/жёлтый акценты"
+ },
+ "45": {
+  "type": "draw",
+  "source": "GMK shop (renders)",
+  "url": "https://www.gmk.net/shop/en/gmk-cyl-taiga-r2-keycaps/gmk10091",
+  "base": "#2f6a55",
+  "accent": "#e8efe9",
+  "note": "фото коробки не найдено; зелёный с белыми легендами (R2)"
+ },
+ "50": {
+  "type": "draw",
+  "source": "Deskhero / Geekhack (renders)",
+  "url": "https://geekhack.org/index.php?topic=116070.0",
+  "base": "#c2b399",
+  "accent": "#6e1f4e",
+  "note": "фото коробки не найдено (есть только бирка-тег); бежевый с пурпурным и зелёным"
+ },
+ "54": {
+  "type": "photo",
+  "file": "boxsrc/54.jpg",
+  "source": "Geekhack GB thread (фото markerchun)",
+  "url": "https://geekhack.org/index.php?topic=125048.0",
+  "base": "#d6cfc1",
+  "accent": "#7c4a9e",
+  "note": "фронт коробки HyperBeige на мраморном фоне; фиолетовый DY + бирюзовый"
+ },
+ "58": {
+  "type": "draw",
+  "source": "GMK shop / NovelKeys (renders)",
+  "url": "https://www.gmk.net/shop/en/gmk-cyl-greg-r2-keycaps/gmk10101",
+  "base": "#fbd62b",
+  "accent": "#2b2b2b",
+  "note": "фото коробки не найдено; жёлтый с тёмно-серым, белые моды"
+ },
+ "62": {
+  "type": "photo",
+  "file": "boxsrc/62.jpg",
+  "source": "gmkgmkgmk.com (markerchun, фото для GMK)",
+  "url": "https://gmkgmkgmk.com/cyl-mutagen",
+  "base": "#b4cc2a",
+  "accent": "#4e5e1a",
+  "note": "фронт коробки CYL Mutagen на тёмном фоне"
+ },
+ "66": {
+  "type": "draw",
+  "source": "Geekhack GB thread (renders, Pantone 421C/RAL7024/2705C/3555C)",
+  "url": "https://geekhack.org/index.php?topic=116109.0",
+  "base": "#b2b4b2",
+  "accent": "#5f259f",
+  "note": "фото коробки не найдено; светло-серый/тёмно-серый с фиолетовым (SNES)"
+ },
+ "71": {
+  "type": "draw",
+  "file": "boxsrc/71.jpg",
+  "source": "gmkgmkgmk.com (markerchun, фото для GMK)",
+  "url": "https://gmkgmkgmk.com/cyl-q01",
+  "base": "#262628",
+  "accent": "#5b3f8f",
+  "note": "СОМНИТЕЛЬНО: на странице Q:01 — универсальная коробка GMK #wearekeycaps (синяя, радуга), а не уникальный дизайн сета | универсальная коробка — рисуем"
+ },
+ "76": {
+  "type": "draw",
+  "source": "Geekhack GB thread (Pantone 426C/445C/1585C)",
+  "url": "https://geekhack.org/index.php?topic=116822.0",
+  "base": "#4f5759",
+  "accent": "#ff6a14",
+  "note": "фото коробки не найдено; серый/чёрный с оранжевыми легендами"
+ },
+ "81": {
+  "type": "draw",
+  "source": "GMK shop / Oblotzky (renders)",
+  "url": "https://www.gmk.net/shop/en/gmk-cyl-analog-dreams-r3-keycaps/gmk10120",
+  "base": "#e3e1d8",
+  "accent": "#8fdccb",
+  "note": "фото коробки не найдено; бежево-белый с мятным, розовым и жёлтым"
+ },
+ "85": {
+  "type": "draw",
+  "source": "Omnitype / Oblotzky (renders)",
+  "url": "https://omnitype.com/products/gmk-symbiote-keycap-set",
+  "base": "#9e86b0",
+  "accent": "#f4a6b4",
+  "note": "фото коробки не найдено (лишь край коробки на фото в GB-треде); лиловый, тёмно-сливовые моды, розовые акценты"
+ }
+}

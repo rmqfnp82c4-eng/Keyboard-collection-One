@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:960px;height:720px;overflow:hidden;background:radial-gradient(90% 75% at 50% 40%,#2c2c2f 0%,#121214 58%,#060607 100%);font-family:"DejaVu Sans","Arial",sans-serif}
+.scene{position:absolute;inset:0;perspective:1700px;perspective-origin:50% 12%}
+.box{position:absolute;left:50%;top:50%;width:620px;height:390px;margin:-225px 0 0 -310px;transform-style:preserve-3d;transform:scale(1.2) rotateX(52deg) rotateZ(-15deg)}
+.shadow{position:absolute;inset:-6px;background:rgba(0,0,0,.8);filter:blur(30px);transform:translate(30px,34px)}
+.lid{position:absolute;inset:0;transform:translateZ(58px);background:{{BASE}};overflow:hidden;border-radius:1px}
+.lid .tint{position:absolute;inset:0;background:linear-gradient(140deg,rgba(255,255,255,.24),rgba(255,255,255,0) 42%,rgba(0,0,0,.20))}
+.lid .stripe{position:absolute;left:0;right:0;bottom:64px;height:10px;background:{{ACCENT}};opacity:.9}
+.lid .name{position:absolute;left:0;right:0;top:44%;transform:translateY(-50%);text-align:center;color:{{INK}};font-weight:900;letter-spacing:.03em;text-transform:uppercase;line-height:1;padding:0 36px;font-size:calc(min(80px, 720px / {{LEN}}))}
+.lid .corner{position:absolute;right:20px;bottom:18px;background:#fff;color:#1f4fa3;font-weight:900;font-size:20px;letter-spacing:.08em;padding:3px 9px;border:2px solid #1f4fa3}
+.lid .prof{position:absolute;left:22px;bottom:18px;background:#111;color:#fff;font-weight:900;font-size:11px;line-height:1;padding:6px 7px;text-align:center}
+.side{position:absolute;left:0;top:390px;width:620px;height:58px;transform-origin:top;transform:translateZ(58px) rotateX(-90deg);background:{{SIDE}};display:flex;align-items:center;overflow:hidden}
+.side .sn{flex:1;padding-left:20px;color:{{INK}};font-weight:900;font-size:26px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+.side .pf{background:#111;color:#fff;font-weight:900;font-size:11px;line-height:1;padding:6px 7px;margin-right:12px;text-align:center}
+.side .gl{background:#f4f4f2;height:100%;width:170px;display:flex;align-items:center;justify-content:center;gap:10px;color:#1f4fa3;font-weight:900;font-size:22px;letter-spacing:.08em}
+.side .gl small{font-size:7px;color:#555;letter-spacing:.05em;line-height:1.15;font-weight:700}
+.end{position:absolute;top:0;left:620px;width:58px;height:390px;transform-origin:left;transform:translateZ(58px) rotateY(90deg);background:{{DARK}}}
+</style></head><body><div class="scene"><div class="box">
+<div class="shadow"></div><div class="end"></div>
+<div class="side"><div class="sn">{{NAME}}</div><div class="pf">{{PROFILE}}</div><div class="gl">GMK<small>MADE IN<br>GERMANY</small></div></div>
+<div class="lid"><div class="tint"></div><div class="stripe"></div><div class="name">{{NAME}}</div><div class="corner">GMK</div></div>
+</div></div></body></html>

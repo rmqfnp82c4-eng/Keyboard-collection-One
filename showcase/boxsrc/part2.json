@@ -1,0 +1,168 @@
+{
+ "2": {
+  "type": "photo",
+  "file": "boxsrc/2.jpg",
+  "source": "Geekhack GB thread (фото участника GB)",
+  "url": "https://geekhack.org/index.php?topic=113197.0",
+  "base": "#ece5d6",
+  "accent": "#7fd6c8",
+  "note": "Коробка-кассета 'Analog Dreams Vol.2' (NovelKeys); реальное фото покупателя из GB-треда, на коробке стикер NK. Коробка сама лиловая с пастелью"
+ },
+ "6": {
+  "type": "draw",
+  "source": "DeskHero (рендеры)",
+  "url": "https://www.deskhero.ca/products/gmk-honor-extras",
+  "base": "#eceae4",
+  "accent": "#3a3f4c",
+  "note": "Фото коробки не найдено; Light base: белые кейкапы, тёмно-серые/графитовые легенды"
+ },
+ "10": {
+  "type": "draw",
+  "source": "DeskHero (рендеры)",
+  "url": "https://www.deskhero.ca/products/gmk-panels-keycaps",
+  "base": "#22416e",
+  "accent": "#e7b032",
+  "note": "Фото коробки не найдено; navy-синий + жёлтый/красный/бирюзовый"
+ },
+ "14": {
+  "type": "draw",
+  "source": "Geekhack IC (MiTo)",
+  "url": "https://geekhack.org/index.php?topic=89079.0",
+  "base": "#3d2a7a",
+  "accent": "#30d5e6",
+  "note": "Фото коробки не найдено (2018, Massdrop); фиолетовые кейкапы, циановые легенды, розовые акценты (#e4307f)"
+ },
+ "18": {
+  "type": "draw",
+  "source": "Oblotzky Industries (рендеры)",
+  "url": "https://oblotzky.industries/products/gmk-cyl-dots-2",
+  "base": "#1f2430",
+  "accent": "#f6c445",
+  "note": "Фото коробки не найдено; тёмно-синие/чёрные кейкапы с цветными точками"
+ },
+ "22": {
+  "type": "draw",
+  "source": "Oblotzky Industries (рендеры)",
+  "url": "https://oblotzky.industries/products/gmk-cyl-dots-2",
+  "base": "#f1f0ec",
+  "accent": "#3fa7d6",
+  "note": "Фото коробки не найдено; белые (WS1) кейкапы с цветными точками"
+ },
+ "26": {
+  "type": "photo",
+  "file": "boxsrc/26.jpg",
+  "source": "Geekhack GB thread GMK Blue Alert R2 (пост дизайнера LightningXI)",
+  "url": "https://geekhack.org/index.php?topic=123626.0",
+  "base": "#e3ddd0",
+  "accent": "#2a63b4",
+  "note": "Бандероль Blue Alert R2 (Win95-окно, небо). ВНИМАНИЕ: предполагаю, что у пользователя R2 (CYL, 2024); у R1 2017 г. (OCO) коробка другая"
+ },
+ "30": {
+  "type": "draw",
+  "source": "Geonworks / Mino Keys",
+  "url": "https://minokeys.com/products/gmk-black-snail",
+  "base": "#1e1e1f",
+  "accent": "#e2dccd",
+  "note": "Фото коробки не найдено; CR чёрный + L9 бежевые легенды (по описанию вендора)"
+ },
+ "34": {
+  "type": "draw",
+  "source": "Omnitype (рендеры)",
+  "url": "https://omnitype.com/products/gmk-dmg-3-keycap-set",
+  "base": "#d6d3d6",
+  "accent": "#a3175f",
+  "note": "Фото коробки DMG 3 не найдено (нашлась только коробка DMG R2 — не подходит); светло-серый + маджента"
+ },
+ "38": {
+  "type": "draw",
+  "source": "Keycaps Info (matrixzj) / DeskHero",
+  "url": "https://matrixzj.github.io/docs/gmk-keycaps/Grand-Prix/",
+  "base": "#c9ccd4",
+  "accent": "#d4dc3a",
+  "note": "Фото коробки не найдено; alpha RAL 280 80 10 (светло-серый), mods navy RAL 270 30 15, акцент лайм RAL 110 80 70 и оранжевый"
+ },
+ "43": {
+  "type": "photo",
+  "file": "boxsrc/43.jpg",
+  "source": "Geekhack GB thread (официальный рендер упаковки, дизайн Sour)",
+  "url": "https://geekhack.org/index.php?topic=106058.0",
+  "base": "#1a2238",
+  "accent": "#f0efe9",
+  "note": "Официальный рендер коробки: лого спереди, Nordic night сзади"
+ },
+ "48": {
+  "type": "draw",
+  "source": "Keycaps Info (matrixzj) / CannonKeys",
+  "url": "https://matrixzj.github.io/docs/gmk-keycaps/Fuji/",
+  "base": "#e3e4ea",
+  "accent": "#e8c3d3",
+  "note": "Фото коробки не найдено; alpha RAL 260 90 05, mods серо-синие RAL 260 60 15 (#7c8598), розовый акцент RAL 330 85 15"
+ },
+ "52": {
+  "type": "draw",
+  "source": "Omnitype (рендеры)",
+  "url": "https://omnitype.com/products/gmk-redacted-keycap-set",
+  "base": "#e6e6e3",
+  "accent": "#1d1d1d",
+  "note": "Фото коробки не найдено; светло-серый/белый + чёрные «цензурные» плашки"
+ },
+ "56": {
+  "type": "draw",
+  "source": "NovelKeys / Oblotzky (рендеры)",
+  "url": "https://oblotzky.industries/products/gmk-cyl-handarbeit-r2",
+  "base": "#c62f32",
+  "accent": "#f0efe9",
+  "note": "Фото коробки не найдено; многоцветные кейкапы (красный, синий, жёлтый, зелёный, фиолетовый) с белыми WS1 легендами"
+ },
+ "60": {
+  "type": "photo",
+  "file": "boxsrc/60.jpg",
+  "source": "Geekhack GB thread (sneak peek дизайнера)",
+  "url": "https://geekhack.org/index.php?topic=113905.0",
+  "base": "#3b2a75",
+  "accent": "#ff4fa3",
+  "note": "Фото фрагмента коробки (белая с сеткой, розовое солнце, пальмы, лого GMK); коробка обрезана сверху/слева — сомнительно по качеству"
+ },
+ "64": {
+  "type": "photo",
+  "file": "boxsrc/64.jpg",
+  "source": "iLumkb",
+  "url": "https://ilumkb.com/products/gmk-cyl-violet-alert",
+  "base": "#e8e3d6",
+  "accent": "#5a2341",
+  "note": "Официальное фото коробки (анютины глазки, надпись Violet Alert), розовый фон"
+ },
+ "69": {
+  "type": "draw",
+  "source": "Keycaps Info (matrixzj) / iLumkb",
+  "url": "https://matrixzj.github.io/docs/gmk-keycaps/Fundamentals/",
+  "base": "#d9d4c7",
+  "accent": "#6b5aa8",
+  "note": "Фото коробки не найдено; alpha 3K бежево-серые с CR легендами, mods 2B серые, акценты зелёный/фиолетовый/бирюзовый"
+ },
+ "74": {
+  "type": "draw",
+  "source": "GMK shop / NovelKeys (рендеры)",
+  "url": "https://www.gmk.net/shop/en/gmk-mtnu-foundation-keycaps/gmk10081",
+  "base": "#ebe8e0",
+  "accent": "#e05a2b",
+  "note": "Фото коробки MTNU Foundation не найдено; CP кремовые + BJ серо-коричневые, акценты красный/оранжевый/бирюзовый/зелёный"
+ },
+ "78": {
+  "type": "photo",
+  "file": "boxsrc/78.jpg",
+  "source": "DeskHero (официальный рендер коробки, Smokey/UNIQEY)",
+  "url": "https://www.deskhero.ca/products/gmk-taegeukgi",
+  "base": "#f2f0ea",
+  "accent": "#cd2e3a",
+  "note": "Официальный рендер коробки: чёрная, красно-синяя рамка, «태극기»; фон тёмный, кадр обрезан"
+ },
+ "83": {
+  "type": "draw",
+  "source": "Oblotzky Industries / DeskHero (рендеры)",
+  "url": "https://oblotzky.industries/products/gmk-cyl-vaporwave-w2",
+  "base": "#b9abea",
+  "accent": "#3c2a9e",
+  "note": "Фото коробки не найдено; лавандовые кейкапы, тёмно-фиолетовые моды/легенды, циановые акценты (#2ad0e0)"
+ }
+}

@@ -34,7 +34,7 @@
       lcdSub: on.length ? `на ${onNames}` : GMK_STATUS[c.status],
       bits: on.length ? [`на ${onNames}`] : [],
       meta: [c.profile === 'MTNU' ? 'MTNU profile' : 'Cherry profile', GMK_STATUS[c.status], c.render ? `рендер: ${c.render.source}` : ''].filter(Boolean).join(' · '),
-      render: c.render || null,
+      render: c.render || null, box: c.box || null,
       cat: `GMK · №${String(c.id).padStart(3, '0')}`,
       tracks: [['Сет', c.name], ['Профиль', c.profile === 'MTNU' ? 'MTNU' : 'Cherry (CYL)'], ['Материал', c.profile === 'MTNU' ? 'PBT doubleshot' : 'ABS doubleshot'], ['Статус', GMK_STATUS[c.status]],
         ['Стоит на', onNames || '—'], ['Свитчи', on.map((k) => k.switchType).filter(Boolean).join(', ') || '—']],
@@ -129,6 +129,7 @@
     const n = it.photos.length;
     return `<div class="back-head"><div class="back-title">${esc(it.title)}</div><div class="back-cat">${esc(it.cat)}</div></div>
       <ol class="tracks">${it.tracks.map((r, i) => `<li><span class="n">${i + 1}.</span><span class="k">${r[0]}</span><span class="v">${esc(r[1] || '—')}</span></li>`).join('')}</ol>
+      ${it.box ? `<div class="back-src">${it.box.kind === 'photo' ? `Коробка: ${it.box.url ? `<a href="${esc(it.box.url)}" target="_blank" rel="noopener">${esc(it.box.source)}</a>` : esc(it.box.source)}` : 'Коробка нарисована в цветах сета'}</div>` : ''}
       ${it.render ? `<div class="back-src">Рендер, не моё фото: ${it.render.url ? `<a href="${esc(it.render.url)}" target="_blank" rel="noopener">${esc(it.render.source)}</a>` : esc(it.render.source)}</div>` : ''}
       <div class="back-foot"><small>${it.render ? 'Официальный рендер' : n ? plural(n, ['фотография', 'фотографии', 'фотографий']) : 'Фото пока нет'}</small>
       <button class="aqua-btn" data-gallery="${it.key}" ${n ? '' : 'disabled'}>${it.render ? 'Смотреть рендер' : 'Смотреть фото'}</button></div>`;

@@ -1,0 +1,174 @@
+{
+ "1": {
+  "type": "photo",
+  "file": "boxsrc/1.jpg",
+  "source": "Escrobox (фото продавца)",
+  "url": "https://www.escrobox.com/vi/listings/item/ea6a9726-0b01-46c7-bc8d-b41522e812d9",
+  "base": "#282a36",
+  "accent": "#bd93f9",
+  "note": "Неофициальное фото с маркетплейса: коробка V2.0 Main Core (обрезана); официального фото коробки не нашёл"
+ },
+ "5": {
+  "type": "photo",
+  "file": "boxsrc/5.jpg",
+  "source": "GMK (gmkgmkgmk.com)",
+  "url": "https://gmkgmkgmk.com/cyl-kitsune",
+  "base": "#363a5e",
+  "accent": "#f2a38e",
+  "note": "Официальное фото коробки GMK Kitsune, мраморный фон"
+ },
+ "9": {
+  "type": "draw",
+  "source": "Drop",
+  "url": "https://drop.com/buy/drop-gmk-white-on-black-katakana-custom-keycap-set",
+  "base": "#1b1b1d",
+  "accent": "#f2f2f2",
+  "note": "Фото коробки Drop WoB Katakana не найдено; у GMK есть только общая коробка классического WoB (#wearekeycaps)"
+ },
+ "13": {
+  "type": "draw",
+  "source": "Geekhack GB",
+  "url": "https://geekhack.org/index.php?topic=113197.0",
+  "base": "#2b2140",
+  "accent": "#e58bc4",
+  "note": "Фото коробки не найдено; тёмно-фиолетовая база, розово-бирюзовые легенды"
+ },
+ "17": {
+  "type": "draw",
+  "source": "Apos Audio",
+  "url": "https://apos.audio/products/gmk-haku-keycaps",
+  "base": "#f1f1ec",
+  "accent": "#1f7a6c",
+  "note": "Фото коробки не найдено; белые алфы, тёмно-бирюзовые моды"
+ },
+ "21": {
+  "type": "draw",
+  "source": "Prototypist",
+  "url": "https://prototypist.net/products/in-stock-gmk-november-fog",
+  "base": "#bccbc2",
+  "accent": "#4a403b",
+  "note": "Фото коробки не найдено; шалфейно-серая база, коричневые акценты"
+ },
+ "25": {
+  "type": "photo",
+  "file": "boxsrc/25.jpg",
+  "source": "GMK (gmkgmkgmk.com)",
+  "url": "https://gmkgmkgmk.com/cyl-kaiju-r3",
+  "base": "#2f6a57",
+  "accent": "#ee5b34",
+  "note": "Официальное фото: зелёная коробка Kaiju R3 (Redux) с глазами 怪獣; есть и тёмная коробка Dark-кита"
+ },
+ "29": {
+  "type": "draw",
+  "source": "GMK",
+  "url": "https://www.gmk.net/shop/en/gmk-cyl-evil-dolch-keycaps/gmk10141",
+  "base": "#2b2b2e",
+  "accent": "#c8102e",
+  "note": "Фото коробки не найдено; чёрно-серые, красные акценты"
+ },
+ "33": {
+  "type": "photo",
+  "file": "boxsrc/33.jpg",
+  "source": "miTo (дизайнер)",
+  "url": "https://mitormk.wordpress.com/serenity/",
+  "base": "#5a4aa0",
+  "accent": "#f0d9f5",
+  "note": "Официальный рендер коробки от дизайнера (две коробки: Base и доп. кит)"
+ },
+ "37": {
+  "type": "draw",
+  "source": "NovelKeys",
+  "url": "https://novelkeys.com/products/mtnu-susu",
+  "base": "#3b3b3e",
+  "accent": "#d6312f",
+  "note": "Фото коробки MTNU Susu не найдено; тёмно-серые, красный акцент"
+ },
+ "42": {
+  "type": "photo",
+  "file": "boxsrc/42.jpg",
+  "source": "eBay (фото продавца)",
+  "url": "https://www.ebay.com/shop/gmk-oni?_nkw=gmk+oni",
+  "base": "#1f3f7d",
+  "accent": "#a8c8ee",
+  "note": "Неофициальное фото: синяя коробка ONI + раскрытые трэи"
+ },
+ "47": {
+  "type": "photo",
+  "file": "boxsrc/47.jpg",
+  "source": "eBay (фото продавца)",
+  "url": "https://www.ebay.com/itm/386929395689",
+  "base": "#12365c",
+  "accent": "#8fd4e6",
+  "note": "Неофициальное фото запечатанной коробки (CannonKeys x GMK), блики от плёнки"
+ },
+ "51": {
+  "type": "photo",
+  "file": "boxsrc/51.jpg",
+  "source": "GMK (gmkgmkgmk.com)",
+  "url": "https://gmkgmkgmk.com/cyl-nervewrecker",
+  "base": "#4b2b8f",
+  "accent": "#d9f20a",
+  "note": "Официальное фото белой коробки с логотипом Nervewrecker"
+ },
+ "55": {
+  "type": "photo",
+  "file": "boxsrc/55.jpg",
+  "source": "Reddit r/MechanicalKeyboards (фото пользователя)",
+  "url": "https://www.reddit.com/r/MechanicalKeyboards/comments/1wn7y05/gmk_king_of_the_seas_is_finally_here/",
+  "base": "#1f3fbf",
+  "accent": "#e8344a",
+  "note": "Неофициальное фото, 640px, коробка видна сбоку/частично"
+ },
+ "59": {
+  "type": "draw",
+  "source": "GMK",
+  "url": "https://www.gmk.net/shop/en/gmk-cyl-masterpiece-r2-keycaps/gmk10113",
+  "base": "#1f6fb2",
+  "accent": "#efe8d6",
+  "note": "Коробка R2 не найдена (на carousell есть коробка R1 — не подходит)"
+ },
+ "63": {
+  "type": "photo",
+  "file": "boxsrc/63.jpg",
+  "source": "GMK (gmkgmkgmk.com)",
+  "url": "https://gmkgmkgmk.com/cyl-british-racing-green-r2",
+  "base": "#13392d",
+  "accent": "#c9a46a",
+  "note": "Официальное фото коробки BRG R2, мраморный фон"
+ },
+ "67": {
+  "type": "photo",
+  "file": "boxsrc/67.jpg",
+  "source": "GMK (gmkgmkgmk.com)",
+  "url": "https://gmkgmkgmk.com/cyl-led-zep-r2",
+  "base": "#d7262b",
+  "accent": "#ece3cc",
+  "note": "Официальное фото: чёрная коробка с красной обложкой Led Zep R2"
+ },
+ "73": {
+  "type": "photo",
+  "file": "boxsrc/73.jpg",
+  "source": "KeebTalk GB (дизайнер)",
+  "url": "https://www.keebtalk.com/t/gb-gmk-avanguardia/12188",
+  "base": "#2a2a35",
+  "accent": "#6c5bd4",
+  "note": "Официальный рендер упаковки из GB-треда, тёмный фон"
+ },
+ "77": {
+  "type": "draw",
+  "source": "NovelKeys",
+  "url": "https://novelkeys.com/products/gmk-blanc-sur-noir",
+  "base": "#1c1c1d",
+  "accent": "#f0f0f0",
+  "note": "Фото коробки не найдено; чёрный с белыми легендами, красный Esc"
+ },
+ "82": {
+  "type": "photo",
+  "file": "boxsrc/82.jpg",
+  "source": "GMK (gmkgmkgmk.com)",
+  "url": "https://gmkgmkgmk.com/cyl-soware-r2",
+  "base": "#9c9e9d",
+  "accent": "#2aa7c9",
+  "note": "Официальное фото: коробка с живописной обложкой + трэи с капами, пёстрый фон"
+ }
+}
