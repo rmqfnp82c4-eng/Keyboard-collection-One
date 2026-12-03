@@ -2,7 +2,7 @@
  "2": {
   "type": "photo",
   "file": "boxsrc/2.jpg",
-  "source": "Geekhack GB thread (фото участника GB)",
+  "source": "Geekhack",
   "url": "https://geekhack.org/index.php?topic=113197.0",
   "base": "#ece5d6",
   "accent": "#7fd6c8",
@@ -51,7 +51,7 @@
  "26": {
   "type": "photo",
   "file": "boxsrc/26.jpg",
-  "source": "Geekhack GB thread GMK Blue Alert R2 (пост дизайнера LightningXI)",
+  "source": "Geekhack · LightningXI",
   "url": "https://geekhack.org/index.php?topic=123626.0",
   "base": "#e3ddd0",
   "accent": "#2a63b4",
@@ -84,7 +84,7 @@
  "43": {
   "type": "photo",
   "file": "boxsrc/43.jpg",
-  "source": "Geekhack GB thread (официальный рендер упаковки, дизайн Sour)",
+  "source": "Geekhack · Sour",
   "url": "https://geekhack.org/index.php?topic=106058.0",
   "base": "#1a2238",
   "accent": "#f0efe9",
@@ -117,7 +117,7 @@
  "60": {
   "type": "photo",
   "file": "boxsrc/60.jpg",
-  "source": "Geekhack GB thread (sneak peek дизайнера)",
+  "source": "Geekhack",
   "url": "https://geekhack.org/index.php?topic=113905.0",
   "base": "#3b2a75",
   "accent": "#ff4fa3",
@@ -151,7 +151,7 @@
  "78": {
   "type": "photo",
   "file": "boxsrc/78.jpg",
-  "source": "DeskHero (официальный рендер коробки, Smokey/UNIQEY)",
+  "source": "DeskHero",
   "url": "https://www.deskhero.ca/products/gmk-taegeukgi",
   "base": "#f2f0ea",
   "accent": "#cd2e3a",

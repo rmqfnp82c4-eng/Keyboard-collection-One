@@ -2,7 +2,7 @@
  "1": {
   "type": "photo",
   "file": "boxsrc/1.jpg",
-  "source": "Escrobox (фото продавца)",
+  "source": "Escrobox",
   "url": "https://www.escrobox.com/vi/listings/item/ea6a9726-0b01-46c7-bc8d-b41522e812d9",
   "base": "#282a36",
   "accent": "#bd93f9",
@@ -67,7 +67,7 @@
  "33": {
   "type": "photo",
   "file": "boxsrc/33.jpg",
-  "source": "miTo (дизайнер)",
+  "source": "miTo",
   "url": "https://mitormk.wordpress.com/serenity/",
   "base": "#5a4aa0",
   "accent": "#f0d9f5",
@@ -84,7 +84,7 @@
  "42": {
   "type": "photo",
   "file": "boxsrc/42.jpg",
-  "source": "eBay (фото продавца)",
+  "source": "eBay",
   "url": "https://www.ebay.com/shop/gmk-oni?_nkw=gmk+oni",
   "base": "#1f3f7d",
   "accent": "#a8c8ee",
@@ -93,7 +93,7 @@
  "47": {
   "type": "photo",
   "file": "boxsrc/47.jpg",
-  "source": "eBay (фото продавца)",
+  "source": "eBay",
   "url": "https://www.ebay.com/itm/386929395689",
   "base": "#12365c",
   "accent": "#8fd4e6",
@@ -110,7 +110,7 @@
  "55": {
   "type": "photo",
   "file": "boxsrc/55.jpg",
-  "source": "Reddit r/MechanicalKeyboards (фото пользователя)",
+  "source": "Reddit r/MechanicalKeyboards",
   "url": "https://www.reddit.com/r/MechanicalKeyboards/comments/1wn7y05/gmk_king_of_the_seas_is_finally_here/",
   "base": "#1f3fbf",
   "accent": "#e8344a",
@@ -143,7 +143,7 @@
  "73": {
   "type": "photo",
   "file": "boxsrc/73.jpg",
-  "source": "KeebTalk GB (дизайнер)",
+  "source": "KeebTalk",
   "url": "https://www.keebtalk.com/t/gb-gmk-avanguardia/12188",
   "base": "#2a2a35",
   "accent": "#6c5bd4",

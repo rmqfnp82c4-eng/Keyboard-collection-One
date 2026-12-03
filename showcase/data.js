@@ -914,7 +914,7 @@ window.COLLECTION = {
    "profile": "CYL",
    "box": {
     "kind": "photo",
-    "source": "Escrobox (фото продавца)",
+    "source": "Escrobox",
     "url": "https://www.escrobox.com/vi/listings/item/ea6a9726-0b01-46c7-bc8d-b41522e812d9"
    }
   },
@@ -935,7 +935,7 @@ window.COLLECTION = {
    },
    "box": {
     "kind": "photo",
-    "source": "Geekhack GB thread (фото участника GB)",
+    "source": "Geekhack",
     "url": "https://geekhack.org/index.php?topic=113197.0"
    }
   },
@@ -1518,7 +1518,7 @@ window.COLLECTION = {
    "profile": "CYL",
    "box": {
     "kind": "photo",
-    "source": "Geekhack GB thread GMK Blue Alert R2 (пост дизайнера LightningXI)",
+    "source": "Geekhack · LightningXI",
     "url": "https://geekhack.org/index.php?topic=123626.0"
    }
   },
@@ -1688,7 +1688,7 @@ window.COLLECTION = {
    },
    "box": {
     "kind": "photo",
-    "source": "miTo (дизайнер)",
+    "source": "miTo",
     "url": "https://mitormk.wordpress.com/serenity/"
    }
   },
@@ -1852,7 +1852,7 @@ window.COLLECTION = {
    "profile": "CYL",
    "box": {
     "kind": "photo",
-    "source": "eBay (фото продавца)",
+    "source": "eBay",
     "url": "https://www.ebay.com/shop/gmk-oni?_nkw=gmk+oni"
    }
   },
@@ -1881,7 +1881,7 @@ window.COLLECTION = {
    "profile": "CYL",
    "box": {
     "kind": "photo",
-    "source": "Geekhack GB thread (официальный рендер упаковки, дизайн Sour)",
+    "source": "Geekhack · Sour",
     "url": "https://geekhack.org/index.php?topic=106058.0"
    }
   },
@@ -1941,7 +1941,7 @@ window.COLLECTION = {
    },
    "box": {
     "kind": "photo",
-    "source": "Escrobox (фото продавца)",
+    "source": "Escrobox",
     "url": "https://www.escrobox.com/vi/listings/item/ea6a9726-0b01-46c7-bc8d-b41522e812d9"
    }
   },
@@ -1962,7 +1962,7 @@ window.COLLECTION = {
    },
    "box": {
     "kind": "photo",
-    "source": "eBay (фото продавца)",
+    "source": "eBay",
     "url": "https://www.ebay.com/itm/386929395689"
    }
   },
@@ -2128,7 +2128,7 @@ window.COLLECTION = {
    },
    "box": {
     "kind": "photo",
-    "source": "Reddit r/MechanicalKeyboards (фото пользователя)",
+    "source": "Reddit r/MechanicalKeyboards",
     "url": "https://www.reddit.com/r/MechanicalKeyboards/comments/1wn7y05/gmk_king_of_the_seas_is_finally_here/"
    }
   },
@@ -2170,7 +2170,7 @@ window.COLLECTION = {
    },
    "box": {
     "kind": "photo",
-    "source": "Geekhack IC (GMK CYL Prussian Alert, Oblotzky) — box dieline",
+    "source": "Geekhack · Oblotzky",
     "url": "https://geekhack.org/index.php?topic=122534.0"
    }
   },
@@ -2227,7 +2227,7 @@ window.COLLECTION = {
    },
    "box": {
     "kind": "photo",
-    "source": "Geekhack GB thread (sneak peek дизайнера)",
+    "source": "Geekhack",
     "url": "https://geekhack.org/index.php?topic=113905.0"
    }
   },
@@ -2478,7 +2478,7 @@ window.COLLECTION = {
    ],
    "profile": "CYL",
    "render": {
-    "source": "MANU, закрытый канал дизайнера",
+    "source": "MANU",
     "url": ""
    },
    "box": {
@@ -2502,7 +2502,7 @@ window.COLLECTION = {
    },
    "box": {
     "kind": "photo",
-    "source": "KeebTalk GB (дизайнер)",
+    "source": "KeebTalk",
     "url": "https://www.keebtalk.com/t/gb-gmk-avanguardia/12188"
    }
   },
@@ -2601,7 +2601,7 @@ window.COLLECTION = {
    "profile": "CYL",
    "box": {
     "kind": "photo",
-    "source": "DeskHero (официальный рендер коробки, Smokey/UNIQEY)",
+    "source": "DeskHero",
     "url": "https://www.deskhero.ca/products/gmk-taegeukgi"
    }
   },

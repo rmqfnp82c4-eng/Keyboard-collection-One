@@ -1,7 +1,8 @@
 (() => {
   const DATA = window.COLLECTION || { keyboards: [], keycaps: [] };
-  const KB_STATUS = { built: 'Собрана', gb: 'Групбай' };
-  const GMK_STATUS = { on_keyboard: 'На клавиатуре', in_box: 'В коробке', gb: 'Групбай' };
+  const { t, n: pl } = window.I18N;
+  const KB_STATUS = { built: t('st_built'), gb: t('st_gb') };
+  const GMK_STATUS = { on_keyboard: t('st_on_keyboard'), in_box: t('st_in_box'), gb: t('st_gb') };
   const $ = (id) => document.getElementById(id);
   const flow = $('flow'), stage = $('stage');
 
@@ -21,7 +22,7 @@
     bits: [k.keycaps, k.switchType].filter(Boolean),
     meta: [k.format, KB_STATUS[k.status]].filter(Boolean).join(' · '),
     cat: `H2O · №${String(k.id).padStart(3, '0')}`,
-    tracks: [['Клавиатура', k.name], ['Цвет', k.color], ['Кейкапы', k.keycaps], ['Свитчи', k.switchType], ['Формат', k.format], ['Статус', KB_STATUS[k.status]]],
+    tracks: [[t('t_keyboard'), k.name], [t('t_color'), k.color], [t('t_keycaps'), k.keycaps], [t('t_switches'), k.switchType], [t('t_format'), k.format], [t('t_status'), KB_STATUS[k.status]]],
     sleeve: { kicker: k.format || 'Custom', stamp: k.status === 'gb' ? 'GROUP BUY' : 'NO PHOTO', kind: 'kb' },
     text: [k.name, k.keycaps, k.switchType, k.color, k.format].filter(Boolean).join(' ').toLowerCase(),
   }));
@@ -31,21 +32,21 @@
     return {
       key: 'g' + c.id, mode: 'gmk', title: c.name, cover: c.cover, photos: c.photos || [], status: c.status, format: null,
       statusLabel: GMK_STATUS[c.status] || c.status,
-      lcdSub: on.length ? `на ${onNames}` : GMK_STATUS[c.status],
-      bits: on.length ? [`на ${onNames}`] : [],
-      meta: [c.profile === 'MTNU' ? 'MTNU profile' : 'Cherry profile', GMK_STATUS[c.status], c.render ? `рендер: ${c.render.source}` : ''].filter(Boolean).join(' · '),
+      lcdSub: on.length ? t('onKb', { x: onNames }) : GMK_STATUS[c.status],
+      bits: on.length ? [t('onKb', { x: onNames })] : [],
+      meta: [c.profile === 'MTNU' ? t('profile_mtnu') : t('profile_cherry'), GMK_STATUS[c.status], c.render ? t('renderBy', { x: c.render.source }) : ''].filter(Boolean).join(' · '),
       render: c.render || null, box: c.box || null,
       cat: `GMK · №${String(c.id).padStart(3, '0')}`,
-      tracks: [['Сет', c.name], ['Профиль', c.profile === 'MTNU' ? 'MTNU' : 'Cherry (CYL)'], ['Материал', c.profile === 'MTNU' ? 'PBT doubleshot' : 'ABS doubleshot'], ['Статус', GMK_STATUS[c.status]],
-        ['Стоит на', onNames || '—'], ['Свитчи', on.map((k) => k.switchType).filter(Boolean).join(', ') || '—']],
+      tracks: [[t('t_set'), c.name], [t('t_profile'), c.profile === 'MTNU' ? 'MTNU' : 'Cherry (CYL)'], [t('t_material'), c.profile === 'MTNU' ? 'PBT doubleshot' : 'ABS doubleshot'], [t('t_status'), GMK_STATUS[c.status]],
+        [t('t_on'), onNames || '—'], [t('t_switches'), on.map((k) => k.switchType).filter(Boolean).join(', ') || '—']],
       sleeve: { kicker: c.profile === 'MTNU' ? 'MTNU profile · PBT' : 'Cherry profile · ABS', stamp: { gb: 'GROUP BUY', in_box: 'IN BOX', on_keyboard: 'ON BOARD' }[c.status] || '', kind: 'gmk', dark: c.status === 'gb' },
       text: [c.name, onNames].join(' ').toLowerCase(),
     };
   });
   const ALL = kbItems.concat(gmkItems);
   const STATUS_SEGS = {
-    kb: [['all', 'Все'], ['built', 'Собраны'], ['gb', 'ГБ']],
-    gmk: [['all', 'Все'], ['on_keyboard', 'На клавиатуре'], ['in_box', 'В коробке'], ['gb', 'ГБ']],
+    kb: [['all', t('f_all')], ['built', t('f_built')], ['gb', t('f_gb')]],
+    gmk: [['all', t('f_all')], ['on_keyboard', t('f_on_keyboard')], ['in_box', t('f_in_box')], ['gb', t('f_gb')]],
   };
 
   // ---------- state ----------
@@ -63,9 +64,9 @@
     const kc = DATA.keycaps;
     const owned = kc.filter((k) => k.status !== 'gb').length;
     $('statusbar').innerHTML =
-      `<span><b>${plural(kbItems.length, ['клавиатура', 'клавиатуры', 'клавиатур'])}</b></span>` +
-      `<span>${built} собрано · ${gb} в ГБ</span>` +
-      `<span><b>${plural(kc.length, ['сет', 'сета', 'сетов'])} GMK</b> · ${owned} на руках · ${kc.length - owned} в ГБ</span>`;
+      `<span><b>${pl('kb', kbItems.length)}</b></span>` +
+      `<span>${t('sb_built', { b: built, g: gb })}</span>` +
+      `<span><b>${pl('set', kc.length)}</b> · ${t('sb_owned', { o: owned, g: kc.length - owned })}</span>`;
   })();
 
   // ---------- format chips ----------
@@ -74,7 +75,7 @@
     const fmts = [...new Set(kbItems.map((k) => k.format).filter(Boolean))]
       .sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
     const seg = $('formatSeg');
-    seg.innerHTML = `<button data-format="all" class="on">Все форматы</button>` +
+    seg.innerHTML = `<button data-format="all" class="on">${t('allFormats')}</button>` +
       fmts.map((f) => `<button data-format="${esc(f)}">${esc(f)}</button>`).join('');
     seg.addEventListener('click', (e) => {
       const b = e.target.closest('button'); if (!b) return;
@@ -129,10 +130,10 @@
     const n = it.photos.length;
     return `<div class="back-head"><div class="back-title">${esc(it.title)}</div><div class="back-cat">${esc(it.cat)}</div></div>
       <ol class="tracks">${it.tracks.map((r, i) => `<li><span class="n">${i + 1}.</span><span class="k">${r[0]}</span><span class="v">${esc(r[1] || '—')}</span></li>`).join('')}</ol>
-      ${it.box ? `<div class="back-src">${it.box.kind === 'photo' ? `Коробка: ${it.box.url ? `<a href="${esc(it.box.url)}" target="_blank" rel="noopener">${esc(it.box.source)}</a>` : esc(it.box.source)}` : 'Коробка нарисована в цветах сета'}</div>` : ''}
-      ${it.render ? `<div class="back-src">Рендер, не моё фото: ${it.render.url ? `<a href="${esc(it.render.url)}" target="_blank" rel="noopener">${esc(it.render.source)}</a>` : esc(it.render.source)}</div>` : ''}
-      <div class="back-foot"><small>${it.render ? 'Официальный рендер' : n ? plural(n, ['фотография', 'фотографии', 'фотографий']) : 'Фото пока нет'}</small>
-      <button class="aqua-btn" data-gallery="${it.key}" ${n ? '' : 'disabled'}>${it.render ? 'Смотреть рендер' : 'Смотреть фото'}</button></div>`;
+      ${it.box ? `<div class="back-src">${it.box.kind === 'photo' ? t('boxFrom', { x: it.box.url ? `<a href="${esc(it.box.url)}" target="_blank" rel="noopener">${esc(it.box.source)}</a>` : esc(it.box.source) }) : t('boxDrawn')}</div>` : ''}
+      ${it.render ? `<div class="back-src">${t('renderNotMine', { x: it.render.url ? `<a href="${esc(it.render.url)}" target="_blank" rel="noopener">${esc(it.render.source)}</a>` : esc(it.render.source) })}</div>` : ''}
+      <div class="back-foot"><small>${it.render ? t('officialRender') : n ? pl('photo', n) : t('noPhoto')}</small>
+      <button class="aqua-btn" data-gallery="${it.key}" ${n ? '' : 'disabled'}>${it.render ? t('viewRender') : t('viewPhotos')}</button></div>`;
   }
   const nodes = new Map();
   ALL.forEach((k) => {
@@ -308,7 +309,7 @@
   function openHud(k, i) {
     hudK = k; $('hud').hidden = false;
     $('hudTitle').textContent = k.mode === 'gmk' && k.tracks[4][1] !== '—' ? `${k.title} — ${k.tracks[4][1]}` : k.title;
-    $('hudStrip').innerHTML = k.photos.map((p, j) => `<button data-i="${j}" aria-label="Фото ${j + 1}"><img src="${esc(p)}" alt="" loading="lazy"></button>`).join('');
+    $('hudStrip').innerHTML = k.photos.map((p, j) => `<button data-i="${j}" aria-label="${t('photoN', { n: j + 1 })}"><img src="${esc(p)}" alt="" loading="lazy"></button>`).join('');
     hudGo(i);
     $('hudClose').focus();
   }
@@ -317,7 +318,7 @@
     const n = hudK.photos.length;
     hudIdx = (i + n) % n;
     $('hudImg').src = hudK.photos[hudIdx];
-    $('hudImg').alt = `${hudK.title} — фото ${hudIdx + 1}`;
+    $('hudImg').alt = t('photoOf', { x: hudK.title, n: hudIdx + 1 });
     $('hudCount').textContent = `${hudIdx + 1} / ${n}`;
     $('hudStrip').querySelectorAll('button').forEach((b, j) => b.classList.toggle('on', j === hudIdx));
     $('hudStrip').children[hudIdx]?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
