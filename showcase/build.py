@@ -36,7 +36,8 @@ COVER_PICK = {
     "KBDFans Pluto": "Pluto-3",
     "Tofu60 3.0": "Tofu60-3.0-3",
     "Umbra I Moonbreaker": "Umbra-I-Moonbreaker-2",
-    "Geonworks F1-8X 722": "722-1",
+    "Geonworks F1-8X 722": "722-9",
+    "TGR & SM Lin Shi Alice": "LinShi-16",
     "Finder Works Tengu": "Tengu-4",
     "Pandora60": "Pandora60-4",
 }
