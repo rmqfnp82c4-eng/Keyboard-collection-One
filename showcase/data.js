@@ -1000,7 +1000,6 @@ window.COLLECTION = {
    "on": [],
    "cover": "boxes/5.jpg",
    "photos": [
-    "boxes/5.jpg",
     "gmk/5.jpg"
    ],
    "profile": "CYL",
@@ -1009,9 +1008,7 @@ window.COLLECTION = {
     "url": "https://www.gmk.net/shop/en/gmk-cyl-kitsune-keycaps/fptk1964.0"
    },
    "box": {
-    "kind": "photo",
-    "source": "GMK (gmkgmkgmk.com)",
-    "url": "https://gmkgmkgmk.com/cyl-kitsune"
+    "kind": "draw"
    }
   },
   {
@@ -1490,7 +1487,6 @@ window.COLLECTION = {
    "on": [],
    "cover": "boxes/25.jpg",
    "photos": [
-    "boxes/25.jpg",
     "gmk/25.jpg"
    ],
    "profile": "CYL",
@@ -1499,9 +1495,7 @@ window.COLLECTION = {
     "url": "https://www.gmk.net/shop/en/gmk-cyl-kaiju-r3-keycaps/gmk10049"
    },
    "box": {
-    "kind": "photo",
-    "source": "GMK (gmkgmkgmk.com)",
-    "url": "https://gmkgmkgmk.com/cyl-kaiju-r3"
+    "kind": "draw"
    }
   },
   {
@@ -2043,7 +2037,6 @@ window.COLLECTION = {
    "on": [],
    "cover": "boxes/51.jpg",
    "photos": [
-    "boxes/51.jpg",
     "gmk/51.jpg"
    ],
    "profile": "CYL",
@@ -2052,9 +2045,7 @@ window.COLLECTION = {
     "url": "https://keybay.tech/products/gmk-nervewrecker-keycaps"
    },
    "box": {
-    "kind": "photo",
-    "source": "GMK (gmkgmkgmk.com)",
-    "url": "https://gmkgmkgmk.com/cyl-nervewrecker"
+    "kind": "draw"
    }
   },
   {
@@ -2111,16 +2102,13 @@ window.COLLECTION = {
    ],
    "cover": "boxes/54.jpg",
    "photos": [
-    "boxes/54.jpg",
     "../Photos/Monokei & TGR TOMO/Monokei & TGR TOMO.jpg",
     "../Photos/Monokei & TGR TOMO/Monokei & TGR TOMO (2).jpg",
     "../Photos/Monokei & TGR TOMO/Monokei & TGR TOMO (3).jpg"
    ],
    "profile": "CYL",
    "box": {
-    "kind": "photo",
-    "source": "Geekhack GB thread (фото markerchun)",
-    "url": "https://geekhack.org/index.php?topic=125048.0"
+    "kind": "draw"
    }
   },
   {
@@ -2268,7 +2256,6 @@ window.COLLECTION = {
    "on": [],
    "cover": "boxes/62.jpg",
    "photos": [
-    "boxes/62.jpg",
     "gmk/62.jpg"
    ],
    "profile": "CYL",
@@ -2277,9 +2264,7 @@ window.COLLECTION = {
     "url": "https://novelkeys.com/products/gmk-cyl-mutagen-keycaps"
    },
    "box": {
-    "kind": "photo",
-    "source": "gmkgmkgmk.com (markerchun, фото для GMK)",
-    "url": "https://gmkgmkgmk.com/cyl-mutagen"
+    "kind": "draw"
    }
   },
   {
@@ -2289,7 +2274,6 @@ window.COLLECTION = {
    "on": [],
    "cover": "boxes/63.jpg",
    "photos": [
-    "boxes/63.jpg",
     "gmk/63.jpg"
    ],
    "profile": "CYL",
@@ -2298,9 +2282,7 @@ window.COLLECTION = {
     "url": "https://matrixzj.github.io/docs/gmk-keycaps/British-Racing-Green/"
    },
    "box": {
-    "kind": "photo",
-    "source": "GMK (gmkgmkgmk.com)",
-    "url": "https://gmkgmkgmk.com/cyl-british-racing-green-r2"
+    "kind": "draw"
    }
   },
   {
@@ -2386,15 +2368,12 @@ window.COLLECTION = {
    ],
    "cover": "boxes/67.jpg",
    "photos": [
-    "boxes/67.jpg",
     "../Photos/Umbra V Sacrifice/Umbra-V-Sacrifice.jpg",
     "../Photos/Umbra V Sacrifice/Umbra-V-Sacrifice-2-2.jpg"
    ],
    "profile": "CYL",
    "box": {
-    "kind": "photo",
-    "source": "GMK (gmkgmkgmk.com)",
-    "url": "https://gmkgmkgmk.com/cyl-led-zep-r2"
+    "kind": "draw"
    }
   },
   {
@@ -2692,7 +2671,6 @@ window.COLLECTION = {
    "on": [],
    "cover": "boxes/82.jpg",
    "photos": [
-    "boxes/82.jpg",
     "gmk/82.jpg"
    ],
    "profile": "CYL",
@@ -2701,9 +2679,7 @@ window.COLLECTION = {
     "url": "https://www.gmk.net/shop/en/gmk-cyl-soware-r2-keycaps/fptk2425.0"
    },
    "box": {
-    "kind": "photo",
-    "source": "GMK (gmkgmkgmk.com)",
-    "url": "https://gmkgmkgmk.com/cyl-soware-r2"
+    "kind": "draw"
    }
   },
   {

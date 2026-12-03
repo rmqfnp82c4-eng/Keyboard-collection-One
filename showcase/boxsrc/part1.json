@@ -9,13 +9,12 @@
   "note": "Неофициальное фото с маркетплейса: коробка V2.0 Main Core (обрезана); официального фото коробки не нашёл"
  },
  "5": {
-  "type": "photo",
-  "file": "boxsrc/5.jpg",
+  "type": "draw",
   "source": "GMK (gmkgmkgmk.com)",
   "url": "https://gmkgmkgmk.com/cyl-kitsune",
   "base": "#363a5e",
   "accent": "#f2a38e",
-  "note": "Официальное фото коробки GMK Kitsune, мраморный фон"
+  "note": "фото markerchun/gmkgmkgmk.com убрано по просьбе владельца; Официальное фото коробки GMK Kitsune, мраморный фон"
  },
  "9": {
   "type": "draw",
@@ -50,13 +49,12 @@
   "note": "Фото коробки не найдено; шалфейно-серая база, коричневые акценты"
  },
  "25": {
-  "type": "photo",
-  "file": "boxsrc/25.jpg",
+  "type": "draw",
   "source": "GMK (gmkgmkgmk.com)",
   "url": "https://gmkgmkgmk.com/cyl-kaiju-r3",
   "base": "#2f6a57",
   "accent": "#ee5b34",
-  "note": "Официальное фото: зелёная коробка Kaiju R3 (Redux) с глазами 怪獣; есть и тёмная коробка Dark-кита"
+  "note": "фото markerchun/gmkgmkgmk.com убрано по просьбе владельца; Официальное фото: зелёная коробка Kaiju R3 (Redux) с глазами 怪獣; есть и тёмная коробка Dark-кита"
  },
  "29": {
   "type": "draw",
@@ -102,13 +100,12 @@
   "note": "Неофициальное фото запечатанной коробки (CannonKeys x GMK), блики от плёнки"
  },
  "51": {
-  "type": "photo",
-  "file": "boxsrc/51.jpg",
+  "type": "draw",
   "source": "GMK (gmkgmkgmk.com)",
   "url": "https://gmkgmkgmk.com/cyl-nervewrecker",
   "base": "#4b2b8f",
   "accent": "#d9f20a",
-  "note": "Официальное фото белой коробки с логотипом Nervewrecker"
+  "note": "фото markerchun/gmkgmkgmk.com убрано по просьбе владельца; Официальное фото белой коробки с логотипом Nervewrecker"
  },
  "55": {
   "type": "photo",
@@ -128,22 +125,20 @@
   "note": "Коробка R2 не найдена (на carousell есть коробка R1 — не подходит)"
  },
  "63": {
-  "type": "photo",
-  "file": "boxsrc/63.jpg",
+  "type": "draw",
   "source": "GMK (gmkgmkgmk.com)",
   "url": "https://gmkgmkgmk.com/cyl-british-racing-green-r2",
   "base": "#13392d",
   "accent": "#c9a46a",
-  "note": "Официальное фото коробки BRG R2, мраморный фон"
+  "note": "фото markerchun/gmkgmkgmk.com убрано по просьбе владельца; Официальное фото коробки BRG R2, мраморный фон"
  },
  "67": {
-  "type": "photo",
-  "file": "boxsrc/67.jpg",
+  "type": "draw",
   "source": "GMK (gmkgmkgmk.com)",
   "url": "https://gmkgmkgmk.com/cyl-led-zep-r2",
   "base": "#d7262b",
   "accent": "#ece3cc",
-  "note": "Официальное фото: чёрная коробка с красной обложкой Led Zep R2"
+  "note": "фото markerchun/gmkgmkgmk.com убрано по просьбе владельца; Официальное фото: чёрная коробка с красной обложкой Led Zep R2"
  },
  "73": {
   "type": "photo",
@@ -163,12 +158,11 @@
   "note": "Фото коробки не найдено; чёрный с белыми легендами, красный Esc"
  },
  "82": {
-  "type": "photo",
-  "file": "boxsrc/82.jpg",
+  "type": "draw",
   "source": "GMK (gmkgmkgmk.com)",
   "url": "https://gmkgmkgmk.com/cyl-soware-r2",
   "base": "#9c9e9d",
   "accent": "#2aa7c9",
-  "note": "Официальное фото: коробка с живописной обложкой + трэи с капами, пёстрый фон"
+  "note": "фото markerchun/gmkgmkgmk.com убрано по просьбе владельца; Официальное фото: коробка с живописной обложкой + трэи с капами, пёстрый фон"
  }
 }

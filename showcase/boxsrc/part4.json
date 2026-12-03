@@ -97,13 +97,12 @@
   "note": "фото коробки не найдено (есть только бирка-тег); бежевый с пурпурным и зелёным"
  },
  "54": {
-  "type": "photo",
-  "file": "boxsrc/54.jpg",
+  "type": "draw",
   "source": "Geekhack GB thread (фото markerchun)",
   "url": "https://geekhack.org/index.php?topic=125048.0",
   "base": "#d6cfc1",
   "accent": "#7c4a9e",
-  "note": "фронт коробки HyperBeige на мраморном фоне; фиолетовый DY + бирюзовый"
+  "note": "фото markerchun/gmkgmkgmk.com убрано по просьбе владельца; фронт коробки HyperBeige на мраморном фоне; фиолетовый DY + бирюзовый"
  },
  "58": {
   "type": "draw",
@@ -114,13 +113,12 @@
   "note": "фото коробки не найдено; жёлтый с тёмно-серым, белые моды"
  },
  "62": {
-  "type": "photo",
-  "file": "boxsrc/62.jpg",
+  "type": "draw",
   "source": "gmkgmkgmk.com (markerchun, фото для GMK)",
   "url": "https://gmkgmkgmk.com/cyl-mutagen",
   "base": "#b4cc2a",
   "accent": "#4e5e1a",
-  "note": "фронт коробки CYL Mutagen на тёмном фоне"
+  "note": "фото markerchun/gmkgmkgmk.com убрано по просьбе владельца; фронт коробки CYL Mutagen на тёмном фоне"
  },
  "66": {
   "type": "draw",
