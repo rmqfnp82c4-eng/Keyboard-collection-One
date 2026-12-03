@@ -883,340 +883,1258 @@ window.COLLECTION = {
  ],
  "keycaps": [
   {
+   "id": 1,
    "name": "GMK Dracula V2",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 1,
+     "name": "MatrixLab Navi 70",
+     "switchType": "Gateron Type-R",
+     "format": "70%"
+    }
+   ],
+   "cover": "covers/1.jpg",
+   "photos": [
+    "../Photos/Navi70/Navi70 (1).jpg",
+    "../Photos/Navi70/Navi70 (2).jpg",
+    "../Photos/Navi70/Navi70 (3).jpg",
+    "../Photos/Navi70/Navi70 (4).jpg",
+    "../Photos/Navi70/Navi70 (5).jpg",
+    "../Photos/Navi70/Navi70 (6).jpg",
+    "../Photos/Navi70/Navi70 (7).jpg",
+    "../Photos/Navi70/Navi70 (8).jpg",
+    "../Photos/Navi70/Navi70 (9).jpg",
+    "../Photos/Navi70/Navi70 (10).jpg",
+    "../Photos/Navi70/Navi70 (11).jpg",
+    "../Photos/Navi70/Navi70 (12).jpg",
+    "../Photos/Navi70/Navi70.jpg"
+   ]
   },
   {
+   "id": 2,
    "name": "GMK Analog Dreams R2",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 3,
    "name": "GMK Parcel",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 22,
+     "name": "Neo Ergo (Navy)",
+     "switchType": "Invokeys x ALAS Daydreamer",
+     "format": "Ergo/Alice"
+    }
+   ],
+   "cover": "covers/22.jpg",
+   "photos": [
+    "../Photos/Neo Ergo/Neo Ergo (1).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (2).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (3).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (4).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (5).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (6).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (7).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (8).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (9).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (10).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (11).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (12).jpg",
+    "../Photos/Neo Ergo/Neo Ergo (13).jpg"
+   ]
   },
   {
+   "id": 4,
    "name": "GMK Cubed",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 21,
+     "name": "Tofu60 2.0 (White)",
+     "switchType": "Gateron Weightlessness",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/21.jpg",
+   "photos": [
+    "../Photos/Tofu60 2.0 White/Tofu60 2.0 White.jpg"
+   ]
   },
   {
+   "id": 5,
    "name": "GMK Kitsune",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 6,
    "name": "GMK Honor Light Base",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 5,
+     "name": "Tofu60 2.0 (Navy)",
+     "switchType": "Gateron Type-R",
+     "format": "60%"
+    },
+    {
+     "id": 20,
+     "name": "Holy60",
+     "switchType": "Invokeys x ALAS Nightshade",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/5.jpg",
+   "photos": [
+    "../Photos/Tofu60 2.0/Tofu60 (1).jpg",
+    "../Photos/Tofu60 2.0/Tofu60 (2).jpg",
+    "../Photos/Tofu60 2.0/Tofu60 (3).jpg",
+    "../Photos/Tofu60 2.0/Tofu60 (4).jpg",
+    "../Photos/Tofu60 2.0/Tofu60 (5).jpg",
+    "../Photos/Tofu60 2.0/Tofu60 (6).jpg",
+    "../Photos/Tofu60 2.0/Tofu60 (7).jpg",
+    "../Photos/Tofu60 2.0/Tofu60 (8).jpg",
+    "../Photos/Tofu60 2.0/Tofu60 (9).jpg",
+    "../Photos/Tofu60 2.0/Tofu60 (10).jpg"
+   ]
   },
   {
+   "id": 7,
    "name": "GMK Striker R2",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 37,
+     "name": "Owlab Jelly Evolv",
+     "switchType": "Keebfront Sinister",
+     "format": "75%"
+    }
+   ],
+   "cover": "covers/37.jpg",
+   "photos": [
+    "../Photos/Owlab Jelly Evolv/JELLY-4.jpg",
+    "../Photos/Owlab Jelly Evolv/JELLY-3.jpg",
+    "../Photos/Owlab Jelly Evolv/JELLY-8.jpg",
+    "../Photos/Owlab Jelly Evolv/JELLY-1.jpg",
+    "../Photos/Owlab Jelly Evolv/JELLY-6.jpg",
+    "../Photos/Owlab Jelly Evolv/JELLY-7.jpg",
+    "../Photos/Owlab Jelly Evolv/JELLY-2.jpg",
+    "../Photos/Owlab Jelly Evolv/JELLY-5.jpg",
+    "../Photos/Owlab Jelly Evolv/JELLY-9.jpg"
+   ]
   },
   {
+   "id": 8,
    "name": "GMK Dualshot R2",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 3,
+     "name": "MMStudio Class60",
+     "switchType": "Owlab London Fog",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/3.jpg",
+   "photos": [
+    "../Photos/Class60/MMClass60 (1).jpg",
+    "../Photos/Class60/MMClass60 (2).jpg",
+    "../Photos/Class60/MMClass60 (3).jpg",
+    "../Photos/Class60/MMClass60 (4).jpg",
+    "../Photos/Class60/MMClass60 (5).jpg",
+    "../Photos/Class60/MMClass60 (6).jpg",
+    "../Photos/Class60/MMClass60 (7).jpg",
+    "../Photos/Class60/MMClass60 (8).jpg",
+    "../Photos/Class60/MMClass60 (9).jpg",
+    "../Photos/Class60/MMClass60 (10).jpg",
+    "../Photos/Class60/MMClass60 (11).jpg",
+    "../Photos/Class60/MMClass60 (12).jpg"
+   ]
   },
   {
+   "id": 9,
    "name": "GMK WOB Katakana",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 48,
+     "name": "Tofu Redux",
+     "switchType": "Cherry MX2A Black",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/48.jpg",
+   "photos": [
+    "../Photos/Tofu Redux/Tofu-Redux.jpg"
+   ]
   },
   {
+   "id": 10,
    "name": "GMK Panels",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 2,
+     "name": "Geonworks Frog Mini",
+     "switchType": "Cherry MX2A Black",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/2.jpg",
+   "photos": [
+    "../Photos/Frog Mini/Frog Mini (1).jpg",
+    "../Photos/Frog Mini/Frog Mini (2).jpg",
+    "../Photos/Frog Mini/Frog Mini (3).jpg",
+    "../Photos/Frog Mini/Frog Mini (4).jpg",
+    "../Photos/Frog Mini/Frog Mini (7).jpg",
+    "../Photos/Frog Mini/Frog Mini (9).jpg",
+    "../Photos/Frog Mini/Frog Mini (10).jpg",
+    "../Photos/Frog Mini/Frog Mini (11).jpg",
+    "../Photos/Frog Mini/Frog Mini (14).jpg",
+    "../Photos/Frog Mini/Frog Mini (15).jpg",
+    "../Photos/Frog Mini/Frog Mini (17).jpg"
+   ]
   },
   {
+   "id": 11,
    "name": "GMK Terror Below",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 17,
+     "name": "Linworks & TGR Dolice",
+     "switchType": "Cherry MX2A Black",
+     "format": "TKL"
+    }
+   ],
+   "cover": "covers/17.jpg",
+   "photos": [
+    "../Photos/Linworks & TGR Dolice/Linworks & TGR Dolice.jpg"
+   ]
   },
   {
+   "id": 12,
    "name": "GMK Royal Cadet",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 7,
+     "name": "KBD8X MKIII",
+     "switchType": "HMX Guava",
+     "format": "TKL"
+    }
+   ],
+   "cover": "covers/7.jpg",
+   "photos": [
+    "../Photos/KBD mkIII/KBD mkIII.jpg"
+   ]
   },
   {
+   "id": 13,
    "name": "GMK Analog Dreams R2 Digital Nightmare",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 18,
+     "name": "Ramaworks Kara",
+     "switchType": "Raptor MX Extreme Gaming Switch",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/18.jpg",
+   "photos": [
+    "../Photos/Ramaworks KARA/KARA.jpg"
+   ]
   },
   {
+   "id": 14,
    "name": "GMK Laser",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 4,
+     "name": "MatrixLab Corsa65",
+     "switchType": "Keebfront DOOM",
+     "format": "65%"
+    }
+   ],
+   "cover": "covers/4.jpg",
+   "photos": [
+    "../Photos/Corsa65/Corsa65 (10).jpg",
+    "../Photos/Corsa65/Corsa65 (2).jpg",
+    "../Photos/Corsa65/Corsa65 (3).jpg",
+    "../Photos/Corsa65/Corsa65 (4).jpg",
+    "../Photos/Corsa65/Corsa65 (5).jpg",
+    "../Photos/Corsa65/Corsa65 (6).jpg",
+    "../Photos/Corsa65/Corsa65 (7).jpg",
+    "../Photos/Corsa65/Corsa65 (8).jpg",
+    "../Photos/Corsa65/Corsa65 (9).jpg",
+    "../Photos/Corsa65/Corsa65 (11).jpg",
+    "../Photos/Corsa65/Corsa65 (12).jpg",
+    "../Photos/Corsa65/Corsa65 (13).jpg",
+    "../Photos/Corsa65/Corsa65 (14).jpg",
+    "../Photos/Corsa65/Corsa65 (15).jpg",
+    "../Photos/Corsa65/Corsa65 (16).jpg",
+    "../Photos/Corsa65/Corsa65 (17).jpg",
+    "../Photos/Corsa65/Corsa65 (18).jpg"
+   ]
   },
   {
+   "id": 15,
    "name": "GMK Pulse",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 27,
+     "name": "El Chibre",
+     "switchType": "Cherry MX2A Purple",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/27.jpg",
+   "photos": [
+    "../Photos/El Chibre/El-Chibre-2.jpg",
+    "../Photos/El Chibre/El-Chibre-3.jpg",
+    "../Photos/El Chibre/El-Chibre-4.jpg",
+    "../Photos/El Chibre/El-Chibre-5.jpg",
+    "../Photos/El Chibre/El-Chibre-6.jpg",
+    "../Photos/El Chibre/El-Chibre-1.jpg"
+   ]
   },
   {
+   "id": 16,
    "name": "GMK Nuclear Data R2",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 10,
+     "name": "Felice Lab Curva 40 R2",
+     "switchType": "Cherry MX2A Brown",
+     "format": "40%"
+    }
+   ],
+   "cover": "covers/10.jpg",
+   "photos": [
+    "../Photos/Curva40/Curva40.jpg"
+   ]
   },
   {
+   "id": 17,
    "name": "GMK Haku",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 8,
+     "name": "La-Versa.kbd Otsukimi",
+     "switchType": "Techno Violet",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/8.jpg",
+   "photos": [
+    "../Photos/Otsukimi/Otsukimi (1).jpg",
+    "../Photos/Otsukimi/Otsukimi (2).jpg",
+    "../Photos/Otsukimi/Otsukimi (3).jpg",
+    "../Photos/Otsukimi/Otsukimi (4).jpg",
+    "../Photos/Otsukimi/Otsukimi (5).jpg",
+    "../Photos/Otsukimi/Otsukimi (6).jpg",
+    "../Photos/Otsukimi/Otsukimi (7).jpg",
+    "../Photos/Otsukimi/Otsukimi (8).jpg",
+    "../Photos/Otsukimi/Otsukimi (9).jpg",
+    "../Photos/Otsukimi/Otsukimi (10).jpg",
+    "../Photos/Otsukimi/Otsukimi (11).jpg",
+    "../Photos/Otsukimi/Otsukimi (12).jpg",
+    "../Photos/Otsukimi/Otsukimi (13).jpg",
+    "../Photos/Otsukimi/Otsukimi (14).jpg",
+    "../Photos/Otsukimi/Otsukimi.jpg"
+   ]
   },
   {
+   "id": 18,
    "name": "GMK Dots R2 (Dark)",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 19,
    "name": "GMK Fright Club",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 13,
+     "name": "Neo Ergo (Nebula)",
+     "switchType": "Outemu Unity",
+     "format": "Ergo/Alice"
+    }
+   ],
+   "cover": "covers/13.jpg",
+   "photos": [
+    "../Photos/Neo Ergo Nebula/Nebula.jpg"
+   ]
   },
   {
+   "id": 20,
    "name": "GMK Skeletor",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 21,
    "name": "GMK November Fog",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 15,
+     "name": "Mode Sonnet",
+     "switchType": "Akko Green Fog",
+     "format": "65%"
+    }
+   ],
+   "cover": "covers/15.jpg",
+   "photos": [
+    "../Photos/Mode Sonnet/Mode Sonnet.jpg"
+   ]
   },
   {
+   "id": 22,
    "name": "GMK Dots R2 (Light)",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 23,
    "name": "GMK Baltic",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 9,
+     "name": "Rule60",
+     "switchType": "Gateron Quinn",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/9.jpg",
+   "photos": [
+    "../Photos/Rule60 V3/Rule60 V3.jpg"
+   ]
   },
   {
+   "id": 24,
    "name": "GMK Gurokawa",
-   "status": "gb"
+   "status": "gb",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 25,
    "name": "GMK Kaiju R3",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 26,
    "name": "GMK Blue Alert",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 46,
+     "name": "Geonworks W1-AT",
+     "switchType": "Cherry MX2A Brown",
+     "format": "100%"
+    }
+   ],
+   "cover": "covers/46.jpg",
+   "photos": [
+    "../Photos/W1-AT/W1-AT.jpg"
+   ]
   },
   {
+   "id": 27,
    "name": "GMK Prussian Blue",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 12,
+     "name": "Geonworks F1-8X V2",
+     "switchType": "Cherry MX2A Purple",
+     "format": "TKL"
+    }
+   ],
+   "cover": "covers/12.jpg",
+   "photos": [
+    "../Photos/F1-8X V2/Geon F1-8X V2 (1).jpg",
+    "../Photos/F1-8X V2/Geon F1-8X V2 (2).jpg",
+    "../Photos/F1-8X V2/Geon F1-8X V2 (3).jpg",
+    "../Photos/F1-8X V2/Geon F1-8X V2 (4).jpg",
+    "../Photos/F1-8X V2/Geon F1-8X V2 (5).jpg",
+    "../Photos/F1-8X V2/Geon F1-8X V2 (6).jpg",
+    "../Photos/F1-8X V2/Geon F1-8X V2 (7).jpg",
+    "../Photos/F1-8X V2/Geon F1-8X V2 (8).jpg",
+    "../Photos/F1-8X V2/Geon F1-8X V2 (9).jpg"
+   ]
   },
   {
+   "id": 28,
    "name": "GMK Higanbana",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 29,
    "name": "GMK Evil Dolch",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 30,
    "name": "GMK Black Snail",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [
+    {
+     "id": 32,
+     "name": "Geonworks F1-8X V2 (2nd)",
+     "switchType": "Gateron Type-R",
+     "format": "TKL"
+    }
+   ],
+   "cover": "covers/32.jpg",
+   "photos": [
+    "../Photos/Geonworks F1-8X V2/Geonworks F2-8X V2.jpg"
+   ]
   },
   {
+   "id": 31,
    "name": "GMK Rubrehose",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 11,
+     "name": "Geonworks F2-84",
+     "switchType": "Cherry MX2A Black",
+     "format": "75%"
+    }
+   ],
+   "cover": "covers/11.jpg",
+   "photos": [
+    "../Photos/F2-84/Geon F2-84 (1).jpg",
+    "../Photos/F2-84/Geon F2-84 (3).jpg",
+    "../Photos/F2-84/Geon F2-84 (4).jpg",
+    "../Photos/F2-84/Geon F2-84 (5).jpg",
+    "../Photos/F2-84/Geon F2-84 (6).jpg",
+    "../Photos/F2-84/Geon F2-84 (7).jpg",
+    "../Photos/F2-84/Geon F2-84 (8).jpg",
+    "../Photos/F2-84/Geon F2-84 (9).jpg",
+    "../Photos/F2-84/Geon F2-84 (10).jpg",
+    "../Photos/F2-84/Geon F2-84 (11).jpg",
+    "../Photos/F2-84/Geon F2-84 (12).jpg",
+    "../Photos/F2-84/Geon F2-84 (13).jpg",
+    "../Photos/F2-84/Geon F2-84 (14).jpg",
+    "../Photos/F2-84/Geon F2-84 (15).jpg",
+    "../Photos/F2-84/Geon F2-84 (16).jpg",
+    "../Photos/F2-84/Geon F2-84 (17).jpg",
+    "../Photos/F2-84/Geon F2-84 (18).jpg",
+    "../Photos/F2-84/Geon F2-84 (19).jpg",
+    "../Photos/F2-84/Geon F2-84 (20).jpg",
+    "../Photos/F2-84/Geon F2-84 (21).jpg",
+    "../Photos/F2-84/Geon F2-84 (22).jpg",
+    "../Photos/F2-84/Geon F2-84 (23).jpg"
+   ]
   },
   {
+   "id": 32,
    "name": "GMK Pulse (Mitolet)",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 19,
+     "name": "Swagkeys Eave65",
+     "switchType": "Gateron Azure Dragon V4",
+     "format": "65%"
+    }
+   ],
+   "cover": "covers/19.jpg",
+   "photos": [
+    "../Photos/Eave65/Eave65.jpg"
+   ]
   },
   {
+   "id": 33,
    "name": "GMK Serenity",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 34,
    "name": "GMK DMG 3",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 6,
+     "name": "Swagkeys Transition Lite",
+     "switchType": "SW x Captain Sterling Ghost Dragon",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/6.jpg",
+   "photos": [
+    "../Photos/Transition Lite/Transition Lite.jpg"
+   ]
   },
   {
+   "id": 35,
    "name": "GMK Mon.Material V1",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 36,
    "name": "GMK Chaos Theory",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 38,
+     "name": "Bowl Pangea Mini",
+     "switchType": "Icey Ice Mango Berry",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/38.jpg",
+   "photos": [
+    "../Photos/Bowl Pangea Mini/Bowl-Pangea-Mini-3.jpg"
+   ]
   },
   {
+   "id": 37,
    "name": "GMK SUSU",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 38,
    "name": "GMK Grand Prix",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 40,
    "name": "GMK Masterpiece",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 31,
+     "name": "Glare65",
+     "switchType": "Clackbits Linear R2",
+     "format": "65%"
+    }
+   ],
+   "cover": "covers/31.jpg",
+   "photos": [
+    "../Photos/Glare65/Glare65 1.jpg",
+    "../Photos/Glare65/Glare65 2.jpg",
+    "../Photos/Glare65/Glare65 3.jpg"
+   ]
   },
   {
+   "id": 41,
    "name": "GMK Metropolis",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 29,
+     "name": "Geonworks Frog TKL",
+     "switchType": "Cherry MX2A Orange",
+     "format": "TKL"
+    }
+   ],
+   "cover": "covers/29.jpg",
+   "photos": [
+    "../Photos/Frog TKL/Frog TKL.jpg"
+   ]
   },
   {
+   "id": 42,
    "name": "GMK ONI",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 36,
+     "name": "TGR & SM Lin Shi Alice",
+     "switchType": "KNC Keys Red Jacket V1 Redux",
+     "format": "Ergo/Alice"
+    }
+   ],
+   "cover": "covers/36.jpg",
+   "photos": [
+    "../Photos/TGR & SM Lin Shi Alice/TGR & SN Lin Shi Alice.jpg"
+   ]
   },
   {
+   "id": 43,
    "name": "GMK Deep Navy",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 26,
+     "name": "Machina Tiga",
+     "switchType": "Gateron Lanes",
+     "format": "65%"
+    }
+   ],
+   "cover": "covers/26.jpg",
+   "photos": [
+    "../Photos/Machina Tiga/Machina-Tiga-5.jpg",
+    "../Photos/Machina Tiga/Machina-Tiga-6.jpg",
+    "../Photos/Machina Tiga/Machina-Tiga-1.jpg",
+    "../Photos/Machina Tiga/Machina-Tiga-2.jpg",
+    "../Photos/Machina Tiga/Machina-Tiga-3.jpg",
+    "../Photos/Machina Tiga/Machina-Tiga-4.jpg"
+   ]
   },
   {
+   "id": 44,
    "name": "GMK Oblivion 40s",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 28,
+     "name": "Ortho60 V2",
+     "switchType": "Gateron Harmonic",
+     "format": "Ortho"
+    }
+   ],
+   "cover": "covers/28.jpg",
+   "photos": [
+    "../Photos/Ortho60 V2/Ortho60 V2.jpg"
+   ]
   },
   {
+   "id": 45,
    "name": "GMK Taiga R2",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 46,
    "name": "GMK Dracula V2 (2nd)",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 47,
    "name": "GMK Nightlight",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 48,
    "name": "GMK Fuji",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 30,
+     "name": "Neson Studio 810E",
+     "switchType": "HMX Firecracker (Tactile)",
+     "format": "TKL"
+    }
+   ],
+   "cover": "covers/30.jpg",
+   "photos": [
+    "../Photos/Neson 810E/Neson 810E.jpg"
+   ]
   },
   {
+   "id": 49,
    "name": "GMK Windbreaker",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 35,
+     "name": "Keyboy40",
+     "switchType": "Keygeek Orange Boi",
+     "format": "40%"
+    }
+   ],
+   "cover": "covers/35.jpg",
+   "photos": [
+    "../Photos/Keyboy40/Keyboy-111.jpg",
+    "../Photos/Keyboy40/Keyboy-4-nj-gthdjq.jpg",
+    "../Photos/Keyboy40/Keyboy-2.jpg",
+    "../Photos/Keyboy40/Keyboy-1.jpg",
+    "../Photos/Keyboy40/Keyboy-6-nj-gthdjq.jpg"
+   ]
   },
   {
+   "id": 50,
    "name": "GMK Fleuriste",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 51,
    "name": "GMK Nervewrecker",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 52,
    "name": "GMK Redacted®",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 53,
    "name": "GMK Combobreaker",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 34,
+     "name": "Sonic170 V2",
+     "switchType": "SWK Jieum",
+     "format": "TKL"
+    }
+   ],
+   "cover": "covers/34.jpg",
+   "photos": [
+    "../Photos/Sonic170 V2/Sonic170-v2-1.jpg",
+    "../Photos/Sonic170 V2/Sonic170-v2-2.jpg"
+   ]
   },
   {
+   "id": 54,
    "name": "GMK Hyperbeige",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 16,
+     "name": "Monokei & TGR Tomo",
+     "switchType": "SWK V Black",
+     "format": "75%"
+    }
+   ],
+   "cover": "covers/16.jpg",
+   "photos": [
+    "../Photos/Monokei & TGR TOMO/Monokei & TGR TOMO.jpg",
+    "../Photos/Monokei & TGR TOMO/Monokei & TGR TOMO (2).jpg",
+    "../Photos/Monokei & TGR TOMO/Monokei & TGR TOMO (3).jpg"
+   ]
   },
   {
+   "id": 55,
    "name": "GMK King of the Seas",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 56,
    "name": "GMK Handarbeit R2",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 41,
+     "name": "Archetype Minerva LX",
+     "switchType": "HMX Sand Storm",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/41.jpg",
+   "photos": [
+    "../Photos/Archetype Minerva LX/Minerva-5.jpg"
+   ]
   },
   {
+   "id": 57,
    "name": "GMK Prussian Alert",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 58,
    "name": "GMK GREG R2",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 59,
    "name": "GMK Masterpiece R2",
-   "status": "gb"
+   "status": "gb",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 60,
    "name": "GMK Retrowave",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 61,
    "name": "GMK Red Samurai",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 62,
    "name": "GMK Mutagen",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 63,
    "name": "GMK British Racing R2",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 64,
    "name": "GMK Violet Alert",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 39,
+     "name": "KBDFans Pluto",
+     "switchType": "Gateron Type-R",
+     "format": "FRL TKL"
+    }
+   ],
+   "cover": "covers/39.jpg",
+   "photos": [
+    "../Photos/KBDFans Pluto/Pluto-1-3.jpg",
+    "../Photos/KBDFans Pluto/Pluto-2-2.jpg",
+    "../Photos/KBDFans Pluto/Pluto-3.jpg"
+   ]
   },
   {
+   "id": 65,
    "name": "GMK Sumi",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 42,
+     "name": "Lucky65 v2",
+     "switchType": "Gateron Oil King",
+     "format": "65%"
+    }
+   ],
+   "cover": "covers/42.jpg",
+   "photos": [
+    "../Photos/Lucky65 v2/Lucky65-V2-4.jpg"
+   ]
   },
   {
+   "id": 66,
    "name": "GMK NTD",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 23,
+     "name": "+84",
+     "switchType": "Wuque Studio WS BigLucky Tactile",
+     "format": "TKL"
+    }
+   ],
+   "cover": "covers/23.jpg",
+   "photos": [
+    "../Photos/+84/84-1.jpg",
+    "../Photos/+84/84-2.jpg"
+   ]
   },
   {
+   "id": 67,
    "name": "GMK Led Zep R2",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 44,
+     "name": "IV Works Umbra V: Sacrifice",
+     "switchType": "g3ms Voidstone",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/44.jpg",
+   "photos": [
+    "../Photos/Umbra V Sacrifice/Umbra-V-Sacrifice.jpg",
+    "../Photos/Umbra V Sacrifice/Umbra-V-Sacrifice-2-2.jpg"
+   ]
   },
   {
+   "id": 68,
    "name": "GMK Skeletor (2nd)",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 43,
+     "name": "Tofu60 3.0",
+     "switchType": "Gateron INK V2 Black Baltic Edition",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/43.jpg",
+   "photos": [
+    "../Photos/Tofu60 3.0/Tofu60-3.0.jpg",
+    "../Photos/Tofu60 3.0/Tofu60-3.0-2.jpg",
+    "../Photos/Tofu60 3.0/Tofu60-3.0-3.jpg"
+   ]
   },
   {
+   "id": 69,
    "name": "GMK Fundamentals",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 53,
+     "name": "Geonworks F1-8X 722",
+     "switchType": "Gateron Lanes",
+     "format": "TKL"
+    }
+   ],
+   "cover": "covers/53.jpg",
+   "photos": [
+    "../Photos/Geonworks F1-8X 722/722-2.jpg",
+    "../Photos/Geonworks F1-8X 722/722-1.jpg",
+    "../Photos/Geonworks F1-8X 722/722-3.jpg",
+    "../Photos/Geonworks F1-8X 722/722-4.jpg"
+   ]
   },
   {
+   "id": 70,
    "name": "GMK Awaken",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 54,
+     "name": "Finder Works Tengu",
+     "switchType": "Cherry MX2A",
+     "format": "Ergo/Alice"
+    }
+   ],
+   "cover": "covers/54.jpg",
+   "photos": [
+    "../Photos/Finder Works Tengu/Tengu-1.jpg",
+    "../Photos/Finder Works Tengu/Tengu-6.jpg",
+    "../Photos/Finder Works Tengu/Tengu-4.jpg",
+    "../Photos/Finder Works Tengu/Tengu-3.jpg",
+    "../Photos/Finder Works Tengu/Tengu-2.jpg",
+    "../Photos/Finder Works Tengu/Tengu-5.jpg"
+   ]
   },
   {
+   "id": 71,
    "name": "GMK Q:01",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 72,
    "name": "GMK Cero1",
-   "status": "gb"
+   "status": "gb",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 73,
    "name": "GMK Avanguardia",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 74,
    "name": "GMK Foundation",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 75,
    "name": "GMK Shanshui",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 76,
    "name": "GMK Cinder",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 77,
    "name": "GMK Blanc sur Noir",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 45,
+     "name": "Tofu60 3.0 ISO",
+     "switchType": "Keygeek × Brian Workshop B1",
+     "format": "60% ISO"
+    }
+   ],
+   "cover": "covers/45.jpg",
+   "photos": [
+    "../Photos/Tofu60 3.0 ISO/Tofu60-3.0-ISO-3.jpg"
+   ]
   },
   {
+   "id": 78,
    "name": "GMK Taegeukgi",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 47,
+     "name": "Geonworks F1-40",
+     "switchType": "Cherry MX2A Black",
+     "format": "40%"
+    }
+   ],
+   "cover": "covers/47.jpg",
+   "photos": [
+    "../Photos/F1-40/F1-40.jpg"
+   ]
   },
   {
+   "id": 79,
    "name": "GMK Agent 01",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 49,
+     "name": "IV Works Umbra I: Moonbreaker",
+     "switchType": "Keygeek Guns N Roses",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/49.jpg",
+   "photos": [
+    "../Photos/Umbra I Moonbreaker/Umbra-I-Moonbreaker.jpg",
+    "../Photos/Umbra I Moonbreaker/Umbra-I-Moonbreaker-2.jpg",
+    "../Photos/Umbra I Moonbreaker/Umbra-I-Moonbreaker-3.jpg"
+   ]
   },
   {
+   "id": 80,
    "name": "GMK Striker R2 (2nd)",
-   "status": "in_box"
+   "status": "in_box",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 81,
    "name": "GMK Analog Dreams R3",
-   "status": "gb"
+   "status": "gb",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 82,
    "name": "GMK Soware R2",
-   "status": "gb"
+   "status": "gb",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 83,
    "name": "GMK Vaporwave W2",
-   "status": "gb"
+   "status": "gb",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 84,
    "name": "GMK Spark",
-   "status": "gb"
+   "status": "gb",
+   "on": [],
+   "cover": null,
+   "photos": []
   },
   {
+   "id": 85,
    "name": "GMK Symbiote",
-   "status": "on_keyboard"
+   "status": "on_keyboard",
+   "on": [
+    {
+     "id": 55,
+     "name": "Pandora60",
+     "switchType": "HMX Sandstorm",
+     "format": "60%"
+    }
+   ],
+   "cover": "covers/55.jpg",
+   "photos": [
+    "../Photos/Pandora60/Pandora60-5.jpg",
+    "../Photos/Pandora60/Pandora60-2.jpg",
+    "../Photos/Pandora60/Pandora60-7.jpg",
+    "../Photos/Pandora60/Pandora60-4.jpg",
+    "../Photos/Pandora60/Pandora60-8.jpg",
+    "../Photos/Pandora60/Pandora60-9.jpg",
+    "../Photos/Pandora60/Pandora60-6.jpg"
+   ]
   }
  ]
 };

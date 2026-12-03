@@ -1,10 +1,10 @@
 (() => {
   const DATA = window.COLLECTION || { keyboards: [], keycaps: [] };
-  const ALL = DATA.keyboards.slice();
+  const KB_STATUS = { built: 'Собрана', gb: 'Групбай' };
+  const GMK_STATUS = { on_keyboard: 'На клавиатуре', in_box: 'В коробке', gb: 'Групбай' };
   const $ = (id) => document.getElementById(id);
   const flow = $('flow'), stage = $('stage');
 
-  const STATUS = { built: 'Собрана', gb: 'Групбай' };
   const plural = (n, f) => {
     const m10 = n % 10, m100 = n % 100;
     const w = m10 === 1 && m100 !== 11 ? f[0] : m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20) ? f[1] : f[2];
@@ -13,8 +13,43 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h % 360; };
 
+  // ---------- unified shelf items ----------
+  const kbItems = DATA.keyboards.map((k) => ({
+    key: 'k' + k.id, mode: 'kb', title: k.name, cover: k.cover, photos: k.photos, status: k.status, format: k.format,
+    statusLabel: KB_STATUS[k.status] || k.status,
+    lcdSub: [k.keycaps, k.switchType].filter(Boolean).join(' — '),
+    bits: [k.keycaps, k.switchType].filter(Boolean),
+    meta: [k.format, KB_STATUS[k.status]].filter(Boolean).join(' · '),
+    cat: `H2O · №${String(k.id).padStart(3, '0')}`,
+    tracks: [['Клавиатура', k.name], ['Цвет', k.color], ['Кейкапы', k.keycaps], ['Свитчи', k.switchType], ['Формат', k.format], ['Статус', KB_STATUS[k.status]]],
+    sleeve: { kicker: k.format || 'Custom', stamp: k.status === 'gb' ? 'GROUP BUY' : 'NO PHOTO', kind: 'kb' },
+    text: [k.name, k.keycaps, k.switchType, k.color, k.format].filter(Boolean).join(' ').toLowerCase(),
+  }));
+  const gmkItems = DATA.keycaps.map((c) => {
+    const on = c.on || [];
+    const onNames = on.map((k) => k.name).join(', ');
+    return {
+      key: 'g' + c.id, mode: 'gmk', title: c.name, cover: c.cover, photos: c.photos || [], status: c.status, format: null,
+      statusLabel: GMK_STATUS[c.status] || c.status,
+      lcdSub: on.length ? `на ${onNames}` : GMK_STATUS[c.status],
+      bits: on.length ? [`на ${onNames}`] : [],
+      meta: ['Cherry profile', GMK_STATUS[c.status]].filter(Boolean).join(' · '),
+      cat: `GMK · №${String(c.id).padStart(3, '0')}`,
+      tracks: [['Сет', c.name], ['Профиль', 'Cherry'], ['Материал', 'ABS doubleshot'], ['Статус', GMK_STATUS[c.status]],
+        ['Стоит на', onNames || '—'], ['Свитчи', on.map((k) => k.switchType).filter(Boolean).join(', ') || '—']],
+      sleeve: { kicker: 'Cherry profile · ABS', stamp: { gb: 'GROUP BUY', in_box: 'IN BOX', on_keyboard: 'ON BOARD' }[c.status] || '', kind: 'gmk', dark: c.status === 'gb' },
+      text: [c.name, onNames].join(' ').toLowerCase(),
+    };
+  });
+  const ALL = kbItems.concat(gmkItems);
+  const STATUS_SEGS = {
+    kb: [['all', 'Все'], ['built', 'Собраны'], ['gb', 'ГБ']],
+    gmk: [['all', 'Все'], ['on_keyboard', 'На клавиатуре'], ['in_box', 'В коробке'], ['gb', 'ГБ']],
+  };
+
   // ---------- state ----------
-  let list = ALL.slice();
+  let mode = 'kb';
+  let list = [];
   let pos = 0;          // float position while dragging
   let cur = 0;          // integer index
   let flippedId = null;
@@ -22,12 +57,12 @@
 
   // ---------- status bar ----------
   (() => {
-    const built = ALL.filter((k) => k.status === 'built').length;
-    const gb = ALL.length - built;
+    const built = kbItems.filter((k) => k.status === 'built').length;
+    const gb = kbItems.length - built;
     const kc = DATA.keycaps;
     const owned = kc.filter((k) => k.status !== 'gb').length;
     $('statusbar').innerHTML =
-      `<span><b>${plural(ALL.length, ['клавиатура', 'клавиатуры', 'клавиатур'])}</b></span>` +
+      `<span><b>${plural(kbItems.length, ['клавиатура', 'клавиатуры', 'клавиатур'])}</b></span>` +
       `<span>${built} собрано · ${gb} в ГБ</span>` +
       `<span><b>${plural(kc.length, ['сет', 'сета', 'сетов'])} GMK</b> · ${owned} на руках · ${kc.length - owned} в ГБ</span>`;
   })();
@@ -35,7 +70,7 @@
   // ---------- format chips ----------
   (() => {
     const order = ['40%', '60%', '60% ISO', '65%', '70%', '75%', 'TKL', 'FRL TKL', '100%', 'Ergo/Alice', 'Ortho'];
-    const fmts = [...new Set(ALL.map((k) => k.format).filter(Boolean))]
+    const fmts = [...new Set(kbItems.map((k) => k.format).filter(Boolean))]
       .sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
     const seg = $('formatSeg');
     seg.innerHTML = `<button data-format="all" class="on">Все форматы</button>` +
@@ -46,6 +81,22 @@
       filters.format = b.dataset.format; apply();
     });
   })();
+  function renderStatusSeg() {
+    $('statusSeg').innerHTML = STATUS_SEGS[mode].map(([v, l]) => `<button data-status="${v}" class="${v === filters.status ? 'on' : ''}">${l}</button>`).join('');
+    $('formatSeg').hidden = mode !== 'kb';
+  }
+  $('modeSeg').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b || b.dataset.mode === mode) return;
+    $('modeSeg').querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b));
+    setMode(b.dataset.mode);
+  });
+  function setMode(m, startKey) {
+    mode = m; filters.status = 'all'; filters.format = 'all';
+    $('formatSeg').querySelectorAll('button').forEach((x) => x.classList.toggle('on', x.dataset.format === 'all'));
+    $('modeSeg').querySelectorAll('button').forEach((x) => x.classList.toggle('on', x.dataset.mode === m));
+    renderStatusSeg();
+    cur = -1; apply(startKey, true);
+  }
   $('statusSeg').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
     $('statusSeg').querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b));
@@ -58,40 +109,40 @@
   });
 
   // ---------- build DOM ----------
-  function sleeveHTML(k) {
-    const h = hue(k.name);
+  function sleeveHTML(it) {
+    const h = hue(it.title), s = it.sleeve;
+    if (s.kind === 'gmk') {
+      return `<div class="sleeve gmk${s.dark ? ' dark' : ''}" style="--accent: hsl(${h} 55% 50%)">
+        <div class="gmk-mark">GMK</div>
+        <div class="sleeve-name">${esc(it.title.replace(/^GMK\s+/, ''))}</div>
+        <div class="sleeve-foot"><span>${esc(s.kicker)}</span><span class="sleeve-stamp">${s.stamp}</span></div>
+      </div>`;
+    }
     return `<div class="sleeve" style="--sleeve: linear-gradient(140deg, hsl(${h} 38% 30%), hsl(${(h + 40) % 360} 30% 12%))">
-      <div class="sleeve-kicker">${esc(k.format || 'Custom')}</div>
-      <div class="sleeve-name">${esc(k.name)}</div>
-      <div class="sleeve-foot"><span>H2O Collection</span><span class="sleeve-stamp">${k.status === 'gb' ? 'GROUP BUY' : 'NO PHOTO'}</span></div>
+      <div class="sleeve-kicker">${esc(s.kicker)}</div>
+      <div class="sleeve-name">${esc(it.title)}</div>
+      <div class="sleeve-foot"><span>H2O Collection</span><span class="sleeve-stamp">${s.stamp}</span></div>
     </div>`;
   }
-  function backHTML(k) {
-    const rows = [
-      ['Клавиатура', k.name],
-      ['Цвет', k.color],
-      ['Кейкапы', k.keycaps],
-      ['Свитчи', k.switchType],
-      ['Формат', k.format],
-      ['Статус', STATUS[k.status] || k.status],
-    ];
-    const n = k.photos.length;
-    return `<div class="back-head"><div class="back-title">${esc(k.name)}</div><div class="back-cat">H2O · №${String(k.id).padStart(3, '0')}</div></div>
-      <ol class="tracks">${rows.map((r, i) => `<li><span class="n">${i + 1}.</span><span class="k">${r[0]}</span><span class="v">${esc(r[1] || '—')}</span></li>`).join('')}</ol>
+  function backHTML(it) {
+    const n = it.photos.length;
+    return `<div class="back-head"><div class="back-title">${esc(it.title)}</div><div class="back-cat">${esc(it.cat)}</div></div>
+      <ol class="tracks">${it.tracks.map((r, i) => `<li><span class="n">${i + 1}.</span><span class="k">${r[0]}</span><span class="v">${esc(r[1] || '—')}</span></li>`).join('')}</ol>
       <div class="back-foot"><small>${n ? plural(n, ['фотография', 'фотографии', 'фотографий']) : 'Фото пока нет'}</small>
-      <button class="aqua-btn" data-gallery="${k.id}" ${n ? '' : 'disabled'}>Смотреть фото</button></div>`;
+      <button class="aqua-btn" data-gallery="${it.key}" ${n ? '' : 'disabled'}>Смотреть фото</button></div>`;
   }
   const nodes = new Map();
   ALL.forEach((k) => {
     const el = document.createElement('div');
     el.className = 'item';
-    el.dataset.id = k.id;
+    el.dataset.id = k.key;
+    el.style.visibility = 'hidden';
     const front = k.cover
-      ? `<img src="${esc(k.cover)}" alt="${esc(k.name)}" loading="lazy" decoding="async" draggable="false">`
+      ? `<img src="${esc(k.cover)}" alt="${esc(k.title)}" loading="lazy" decoding="async" draggable="false">`
       : sleeveHTML(k);
     el.innerHTML = `<div class="card"><div class="face front">${front}</div><div class="face back">${backHTML(k)}</div></div>
       <div class="reflect">${k.cover ? `<img src="${esc(k.cover)}" alt="" loading="lazy" decoding="async" draggable="false">` : sleeveHTML(k)}</div>`;
-    nodes.set(k.id, el);
+    nodes.set(k.key, el);
     flow.appendChild(el);
   });
 
@@ -100,10 +151,10 @@
   function layout(p, animate = true) {
     const W = coverW();
     const side = W * 0.64, step = W * 0.21, depth = W * 0.62, ang = 72;
-    const visible = new Set(list.map((k) => k.id));
-    nodes.forEach((el) => { if (!visible.has(+el.dataset.id)) { el.style.visibility = 'hidden'; el.style.opacity = 0; } });
+    const visible = new Set(list.map((k) => k.key));
+    nodes.forEach((el) => { if (!visible.has(el.dataset.id)) { el.style.visibility = 'hidden'; el.style.opacity = 0; } });
     list.forEach((k, i) => {
-      const el = nodes.get(k.id);
+      const el = nodes.get(k.key);
       const d = i - p, a = Math.abs(d), s = Math.sign(d);
       let x, z, r;
       if (a < 1) { x = d * side; z = -a * depth; r = -d * ang; }
@@ -114,7 +165,7 @@
       const hide = a > 10;
       el.style.visibility = hide ? 'hidden' : 'visible';
       el.style.opacity = hide ? 0 : a > 7 ? Math.max(0, 1 - (a - 7) / 3) : 1;
-      if (flippedId === k.id && Math.round(p) !== i) { el.classList.remove('flipped'); flippedId = null; }
+      if (flippedId === k.key && Math.round(p) !== i) { el.classList.remove('flipped'); flippedId = null; }
     });
   }
 
@@ -128,17 +179,16 @@
     $('lcdTotal').textContent = total;
     $('lcdBar').style.width = total ? `${((cur + 1) / total) * 100}%` : '0';
     if (!k) { $('lcdTitle').textContent = 'H2O · Keyboard Collection'; $('lcdSub').innerHTML = '&nbsp;'; return; }
-    $('lcdTitle').textContent = k.name;
-    $('lcdSub').textContent = [k.keycaps, k.switchType].filter(Boolean).join(' — ') || (STATUS[k.status] || '');
-    $('capTitle').textContent = k.name;
-    const bits = [k.keycaps, k.switchType].filter(Boolean).map((x) => `<b>${esc(x)}</b>`);
-    const meta = [k.format, STATUS[k.status]].filter(Boolean).join(' · ');
-    $('capSub').innerHTML = (bits.length ? bits.join(' · ') + '<br>' : '') + esc(meta);
+    $('lcdTitle').textContent = k.title;
+    $('lcdSub').textContent = k.lcdSub || k.statusLabel || '';
+    $('capTitle').textContent = k.title;
+    const bits = k.bits.map((x) => `<b>${esc(x)}</b>`);
+    $('capSub').innerHTML = (bits.length ? bits.join(' · ') + '<br>' : '') + esc(k.meta);
     const tw = $('scTrack').clientWidth, th = $('scThumb').offsetWidth;
     const thumbW = Math.max(34, Math.min(tw * 0.22, tw / Math.max(total, 1) * 4));
     $('scThumb').style.width = `${thumbW}px`;
     $('scThumb').style.left = `${total > 1 ? (cur / (total - 1)) * (tw - thumbW) : 0}px`;
-    try { history.replaceState(null, '', `#${k.id}`); } catch (_) {}
+    try { history.replaceState(null, '', `#${k.key}`); } catch (_) {}
   }
 
   function go(i, animate = true) {
@@ -149,23 +199,24 @@
     updateInfo();
   }
 
-  function apply() {
-    const keepId = list[cur]?.id;
-    list = ALL.filter((k) =>
+  function apply(startKey, instant) {
+    const keepKey = startKey || list[cur]?.key;
+    list = ALL.filter((k) => k.mode === mode &&
       (filters.status === 'all' || k.status === filters.status) &&
       (filters.format === 'all' || k.format === filters.format) &&
-      (!filters.q || [k.name, k.keycaps, k.switchType, k.color, k.format].filter(Boolean).join(' ').toLowerCase().includes(filters.q)));
+      (!filters.q || k.text.includes(filters.q)));
     if (flippedId) { nodes.get(flippedId)?.classList.remove('flipped'); flippedId = null; }
-    const idx = list.findIndex((k) => k.id === keepId);
-    go(idx >= 0 ? idx : Math.min(cur, Math.max(0, Math.floor((list.length - 1) / 2))), true);
+    const idx = list.findIndex((k) => k.key === keepKey);
+    const mid = Math.max(0, Math.floor((list.length - 1) / 2));
+    go(idx >= 0 ? idx : mid, !instant);
   }
 
   function flip() {
     const k = list[cur]; if (!k) return;
-    const el = nodes.get(k.id);
-    if (flippedId && flippedId !== k.id) nodes.get(flippedId)?.classList.remove('flipped');
+    const el = nodes.get(k.key);
+    if (flippedId && flippedId !== k.key) nodes.get(flippedId)?.classList.remove('flipped');
     el.classList.toggle('flipped');
-    flippedId = el.classList.contains('flipped') ? k.id : null;
+    flippedId = el.classList.contains('flipped') ? k.key : null;
   }
 
   // ---------- input ----------
@@ -223,13 +274,13 @@
     if (d.moved) { go(Math.round(pos)); return; }
     const item = e.target.closest('.item');
     if (!item) return;
-    const idx = list.findIndex((k) => k.id === +item.dataset.id);
+    const idx = list.findIndex((k) => k.key === item.dataset.id);
     if (idx === cur) flip(); else if (idx >= 0) go(idx);
   });
 
   flow.addEventListener('click', (e) => {
     const b = e.target.closest('.aqua-btn');
-    if (b && !b.disabled) { e.stopPropagation(); const k = ALL.find((x) => x.id === +b.dataset.gallery); openHud(k, 0); }
+    if (b && !b.disabled) { e.stopPropagation(); const k = ALL.find((x) => x.key === b.dataset.gallery); openHud(k, 0); }
   });
   flow.addEventListener('pointerup', (e) => { if (e.target.closest('.aqua-btn')) e.stopPropagation(); }, true);
 
@@ -253,7 +304,7 @@
   let hudK = null, hudIdx = 0;
   function openHud(k, i) {
     hudK = k; $('hud').hidden = false;
-    $('hudTitle').textContent = k.name;
+    $('hudTitle').textContent = k.mode === 'gmk' && k.tracks[4][1] !== '—' ? `${k.title} — ${k.tracks[4][1]}` : k.title;
     $('hudStrip').innerHTML = k.photos.map((p, j) => `<button data-i="${j}" aria-label="Фото ${j + 1}"><img src="${esc(p)}" alt="" loading="lazy"></button>`).join('');
     hudGo(i);
     $('hudClose').focus();
@@ -263,7 +314,7 @@
     const n = hudK.photos.length;
     hudIdx = (i + n) % n;
     $('hudImg').src = hudK.photos[hudIdx];
-    $('hudImg').alt = `${hudK.name} — фото ${hudIdx + 1}`;
+    $('hudImg').alt = `${hudK.title} — фото ${hudIdx + 1}`;
     $('hudCount').textContent = `${hudIdx + 1} / ${n}`;
     $('hudStrip').querySelectorAll('button').forEach((b, j) => b.classList.toggle('on', j === hudIdx));
     $('hudStrip').children[hudIdx]?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
@@ -282,8 +333,15 @@
   $('hudImg').draggable = false;
 
   // ---------- start ----------
-  const fromHash = +location.hash.slice(1);
-  const startIdx = list.findIndex((k) => k.id === fromHash);
-  go(startIdx >= 0 ? startIdx : Math.floor(list.length / 2), false);
+  let h = decodeURIComponent(location.hash.slice(1));
+  if (/^\d+$/.test(h)) h = 'k' + h;
+  setMode(h.startsWith('g') ? 'gmk' : 'kb', h || undefined);
+  window.addEventListener('hashchange', () => {
+    let x = decodeURIComponent(location.hash.slice(1));
+    if (/^\d+$/.test(x)) x = 'k' + x;
+    if (!x || x === list[cur]?.key) return;
+    const m = x.startsWith('g') ? 'gmk' : 'kb';
+    if (m !== mode) setMode(m, x); else { const i = list.findIndex((k) => k.key === x); if (i >= 0) go(i); }
+  });
   requestAnimationFrame(() => flow.focus({ preventScroll: true }));
 })();

@@ -43,17 +43,18 @@
   </header>
 
   <nav class="filterbar" aria-label="Фильтры">
-    <div class="segmented" id="statusSeg" role="tablist">
-      <button data-status="all" class="on">Все</button>
-      <button data-status="built">Собраны</button>
-      <button data-status="gb">ГБ</button>
+    <div class="segmented mode" id="modeSeg" role="tablist" aria-label="Полка">
+      <button data-mode="kb" class="on">Клавиатуры</button>
+      <button data-mode="gmk">Сеты GMK</button>
     </div>
+    <span class="fb-sep" aria-hidden="true"></span>
+    <div class="segmented" id="statusSeg"></div>
     <div class="formats" id="formatSeg"></div>
     <a class="catalog-link" href="../catalog.html">Каталог&nbsp;→</a>
   </nav>
 
   <main class="stage" id="stage">
-    <div class="flow" id="flow" tabindex="0" aria-label="Обложки клавиатур. Стрелки — листать, Enter — перевернуть"></div>
+    <div class="flow" id="flow" tabindex="0" aria-label="Обложки коллекции. Стрелки — листать, Enter — перевернуть"></div>
     <div class="empty" id="empty" hidden>Ничего не найдено</div>
 
     <section class="caption" id="caption">

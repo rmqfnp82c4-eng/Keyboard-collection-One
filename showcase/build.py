@@ -51,7 +51,21 @@ for r in rows:
 
 kc_block = static[static.find("keycapSetsData: KeycapSetData"):]
 kc_block = kc_block[:kc_block.find("];")]
-gmk = [{"name": n, "status": s} for n, s in re.findall(r'name: "([^"]+)", status: "([a-z_]+)"', kc_block)]
+# Keyboard "keycaps" field -> keycap set name, where the spelling differs
+ALIAS = {
+    "GMK Dracula V2.0 GIT CORE": "GMK Dracula V2",
+    "GMK Analog Dreams R2 Digital Nightmares": "GMK Analog Dreams R2 Digital Nightmare",
+    "GMK Metropolis R2": "GMK Metropolis",
+    "GMK Skeletor R2": "GMK Skeletor (2nd)",
+    "GMK Black Snail (Red Cyrillic)": "GMK Black Snail",
+}
+gmk = []
+for kid, n, s in re.findall(r'id: (\d+), name: "([^"]+)", status: "([a-z_]+)"', kc_block):
+    on = [k for k in items if k["keycaps"] and ALIAS.get(k["keycaps"], k["keycaps"]) == n]
+    gmk.append({"id": int(kid), "name": n, "status": s,
+                "on": [{"id": k["id"], "name": k["name"], "switchType": k["switchType"], "format": k["format"]} for k in on],
+                "cover": next((k["cover"] for k in on if k["cover"]), None),
+                "photos": next((k["photos"] for k in on if k["photos"]), [])})
 with open(os.path.join(ROOT, "showcase/data.js"), "w", encoding="utf-8") as f:
     f.write("window.COLLECTION = " + json.dumps({"keyboards": items, "keycaps": gmk}, ensure_ascii=False, indent=1) + ";\n")
 print(len(items), "keyboards,", sum(1 for i in items if i["cover"]), "with covers;", len(gmk), "keycaps")
