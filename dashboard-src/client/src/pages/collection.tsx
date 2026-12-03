@@ -30,7 +30,7 @@ interface Keyboard {
 }
 
 export default function Collection() {
-  const { t, locale } = useI18n();
+  const { t, formatNumber, formatDate } = useI18n();
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState("all");
   const [galleryKeyboard, setGalleryKeyboard] = useState<Keyboard | null>(null);
@@ -49,10 +49,8 @@ export default function Collection() {
       queryClient.invalidateQueries({ queryKey: ["/api/stats"] });
       const kb = keyboards?.find((k) => k.id === id);
       toast({
-        title: locale === "ru" ? "✅ Отмечено!" : "✅ Marked!",
-        description: locale === "ru"
-          ? `${kb?.name || ""} используется сегодня`
-          : `${kb?.name || ""} is your board today`,
+        title: t("toast.marked"),
+        description: kb ? t("toast.namedToday", { name: kb.name }) : t("toast.kbToday"),
       });
     },
   });
@@ -94,7 +92,7 @@ export default function Collection() {
           {t("coll.title")}
         </h1>
         <p className="text-sm text-muted-foreground mt-0.5">
-          {keyboards?.length || 0} {t("coll.keyboards")}
+          {t("coll.count", { n: formatNumber(keyboards?.length || 0) })}
         </p>
       </div>
 
@@ -205,7 +203,7 @@ export default function Collection() {
                     <div className="flex items-center gap-1 text-xs text-muted-foreground">
                       <Clock className="w-3 h-3" />
                       {kb.lastUsedAt
-                        ? `${t("coll.used")} ${kb.lastUsedAt}`
+                        ? t("coll.usedOn", { date: formatDate(kb.lastUsedAt) })
                         : t("coll.neverTracked")}
                     </div>
                     <Button

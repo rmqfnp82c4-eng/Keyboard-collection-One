@@ -43,7 +43,7 @@
   --chart-3: 183 65% 38%;
   --chart-4: 150 50% 42%;
   --chart-5: 12 78% 55%;
-  --font-sans: "General Sans", "Inter", sans-serif;
+  --font-sans: "General Sans", "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: "JetBrains Mono", monospace;
   --radius: 0.625rem;
@@ -175,4 +175,12 @@
   .tabular-nums {
     font-variant-numeric: tabular-nums lining-nums;
   }
+}
+
+/* CJK: per-language font priority; uppercase/tracking adds nothing for CJK */
+html:lang(zh-CN) {
+  --font-sans: "General Sans", "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+}
+html:lang(ko) {
+  --font-sans: "General Sans", "Inter", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
 }

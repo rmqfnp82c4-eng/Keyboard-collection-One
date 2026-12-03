@@ -75,7 +75,7 @@ function CustomTooltip({ active, payload, label }: any) {
 }
 
 export default function StatsPage() {
-  const { t } = useI18n();
+  const { t, formatNumber } = useI18n();
   const { data: stats, isLoading: statsLoading } = useQuery<Stats>({
     queryKey: ["/api/stats"],
   });
@@ -143,7 +143,7 @@ export default function StatsPage() {
         <Card data-testid="card-stat-days">
           <CardContent className="p-4 text-center">
             <Calendar className="w-5 h-5 mx-auto text-primary mb-2" />
-            <p className="text-3xl font-bold tabular-nums">{daysInHobby}</p>
+            <p className="text-3xl font-bold tabular-nums">{formatNumber(daysInHobby)}</p>
             <p className="text-xs text-muted-foreground mt-1">{t("stats.daysInHobby")}</p>
           </CardContent>
         </Card>

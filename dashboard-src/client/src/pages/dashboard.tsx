@@ -46,7 +46,7 @@ interface Stats {
 }
 
 export default function Dashboard() {
-  const { t, locale } = useI18n();
+  const { t, tp, formatNumber } = useI18n();
   const { toast } = useToast();
   const [usedIds, setUsedIds] = useState<Set<number>>(new Set());
   const { data: stats, isLoading } = useQuery<Stats>({
@@ -62,10 +62,8 @@ export default function Dashboard() {
       queryClient.invalidateQueries({ queryKey: ["/api/keyboards"] });
       setUsedIds((prev) => new Set(prev).add(id));
       toast({
-        title: locale === "ru" ? "✅ Отмечено!" : "✅ Marked!",
-        description: locale === "ru"
-          ? "Клавиатура используется сегодня"
-          : "Keyboard is your board today",
+        title: t("toast.marked"),
+        description: t("toast.kbToday"),
       });
     },
   });
@@ -85,27 +83,31 @@ export default function Dashboard() {
 
   const kpiCards = [
     {
+      id: "keyboards",
       label: t("dash.keyboards"),
       value: stats.totalKeyboards,
-      sub: `${stats.builtKeyboards} ${t("dash.built")} · ${stats.groupBuys} ${t("dash.gb")}`,
+      sub: t("dash.kbSub", { built: formatNumber(stats.builtKeyboards), gb: formatNumber(stats.groupBuys) }),
       icon: Keyboard,
       color: "text-primary",
     },
     {
+      id: "gmk-sets",
       label: t("dash.gmkSets"),
       value: stats.totalKeycapSets,
-      sub: `${stats.keycapsOnKeyboard} ${t("dash.onBoard")} · ${stats.keycapsInBox} ${t("dash.inBox")}`,
+      sub: t("dash.kcSub", { on: formatNumber(stats.keycapsOnKeyboard), box: formatNumber(stats.keycapsInBox) }),
       icon: Box,
       color: "text-chart-3",
     },
     {
+      id: "switches",
       label: t("dash.switches"),
       value: stats.totalSwitches,
-      sub: `${Object.keys(stats.switchBrands).length} ${t("dash.brands")}`,
+      sub: t("dash.swSub", { n: formatNumber(Object.keys(stats.switchBrands).length) }),
       icon: ToggleLeft,
       color: "text-chart-2",
     },
     {
+      id: "need-rotation",
       label: t("dash.needRotation"),
       value: stats.neverUsed.length,
       sub: t("dash.neverTracked"),
@@ -123,9 +125,6 @@ export default function Dashboard() {
     .sort((a, b) => b[1] - a[1])
     .slice(0, 5);
 
-  function boardWord(count: number) {
-    return count > 1 ? t("dash.boards") : t("dash.board");
-  }
 
   return (
     <div className="p-4 md:p-6 space-y-6 max-w-[1400px]">
@@ -144,7 +143,7 @@ export default function Dashboard() {
       {/* KPI Row */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         {kpiCards.map((kpi) => (
-          <Card key={kpi.label} data-testid={`card-kpi-${kpi.label.toLowerCase().replace(/\s/g, "-")}`}>
+          <Card key={kpi.id} data-testid={`card-kpi-${kpi.id}`}>
             <CardContent className="p-4">
               <div className="flex items-center justify-between mb-2">
                 <span className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
@@ -152,7 +151,7 @@ export default function Dashboard() {
                 </span>
                 <kpi.icon className={`w-4 h-4 ${kpi.color}`} />
               </div>
-              <p className="text-2xl font-bold tabular-nums">{kpi.value}</p>
+              <p className="text-2xl font-bold tabular-nums">{formatNumber(kpi.value)}</p>
               <p className="text-xs text-muted-foreground mt-1">{kpi.sub}</p>
             </CardContent>
           </Card>
@@ -205,7 +204,7 @@ export default function Dashboard() {
                     data-testid="button-use-today"
                   >
                     <Check className="w-3.5 h-3.5 mr-1" />
-                    {locale === "ru" ? "Отмечено" : "Used"}
+                    {t("dash.used")}
                   </Button>
                 ) : (
                   <Button
@@ -252,7 +251,7 @@ export default function Dashboard() {
                   <span className="text-sm">{name}</span>
                 </div>
                 <Badge variant="secondary" className="tabular-nums text-xs">
-                  {count} {boardWord(count)}
+                  {tp("boards", count)}
                 </Badge>
               </div>
             ))}
@@ -280,7 +279,7 @@ export default function Dashboard() {
                   <span className="text-sm">{name}</span>
                 </div>
                 <Badge variant="secondary" className="tabular-nums text-xs">
-                  {count} {boardWord(count)}
+                  {tp("boards", count)}
                 </Badge>
               </div>
             ))}

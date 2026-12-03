@@ -14,7 +14,7 @@ import {
   Menu,
   X,
 } from "lucide-react";
-import { I18nProvider, useI18n } from "./lib/i18n";
+import { I18nProvider, useI18n, LOCALES } from "./lib/i18n";
 import { ScrollToTop } from "@/components/scroll-to-top";
 import Dashboard from "./pages/dashboard";
 import Collection from "./pages/collection";
@@ -23,6 +23,7 @@ import StatsPage from "./pages/stats-page";
 import NotFound from "./pages/not-found";
 
 function ThemeToggle() {
+  const { t } = useI18n();
   const [dark, setDark] = useState(
     () => window.matchMedia("(prefers-color-scheme: dark)").matches
   );
@@ -36,27 +37,46 @@ function ThemeToggle() {
       onClick={() => setDark(!dark)}
       className="p-2 rounded-lg hover:bg-accent transition-colors"
       data-testid="theme-toggle"
-      aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
+      aria-label={dark ? t("a11y.lightMode") : t("a11y.darkMode")}
     >
       {dark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
     </button>
   );
 }
 
-function LocaleToggle() {
-  const { locale, setLocale } = useI18n();
+function LocaleSwitcher() {
+  const { locale, setLocale, t } = useI18n();
 
   return (
-    <button
-      onClick={() => setLocale(locale === "en" ? "ru" : "en")}
-      className="flex items-center gap-1 px-2 py-1.5 rounded-lg hover:bg-accent transition-colors text-xs font-semibold text-sidebar-foreground"
-      data-testid="locale-toggle"
-      aria-label="Toggle language"
+    <div
+      role="radiogroup"
+      aria-label={t("a11y.language")}
+      className="grid grid-cols-4 gap-0.5 p-0.5 rounded-lg bg-sidebar-accent/60 border border-sidebar-border"
+      data-testid="locale-switcher"
     >
-      <span className="text-[10px] leading-none opacity-60">{locale === "en" ? "EN" : "RU"}</span>
-      <span className="text-sidebar-foreground/60">→</span>
-      <span className="leading-none text-primary">{locale === "en" ? "RU" : "EN"}</span>
-    </button>
+      {LOCALES.map((l) => {
+        const active = l.code === locale;
+        return (
+          <button
+            key={l.code}
+            type="button"
+            role="radio"
+            aria-checked={active}
+            lang={l.code === "zh" ? "zh-CN" : l.code}
+            title={l.name}
+            onClick={() => setLocale(l.code)}
+            className={`px-1 py-1 rounded-md text-[11px] font-semibold leading-none whitespace-nowrap transition-colors ${
+              active
+                ? "bg-background text-primary shadow-sm"
+                : "text-sidebar-foreground/60 hover:text-sidebar-foreground hover:bg-sidebar-accent"
+            }`}
+            data-testid={`locale-${l.code}`}
+          >
+            {l.label}
+          </button>
+        );
+      })}
+    </div>
   );
 }
 
@@ -129,10 +149,10 @@ function SidebarContent({ onNavigate }: SidebarContentProps) {
         })}
       </nav>
 
-      <div className="p-3 border-t border-sidebar-border flex items-center justify-between">
-        <span className="text-xs text-sidebar-foreground/50">v1.0</span>
-        <div className="flex items-center gap-1">
-          <LocaleToggle />
+      <div className="p-3 border-t border-sidebar-border space-y-2">
+        <LocaleSwitcher />
+        <div className="flex items-center justify-between">
+          <span className="text-xs text-sidebar-foreground/50">v1.0</span>
           <ThemeToggle />
         </div>
       </div>
@@ -141,12 +161,13 @@ function SidebarContent({ onNavigate }: SidebarContentProps) {
 }
 
 function MobileHeader({ onMenuClick }: { onMenuClick: () => void }) {
+  const { t } = useI18n();
   return (
     <header className="md:hidden flex items-center justify-between px-4 h-14 border-b border-sidebar-border bg-sidebar text-sidebar-foreground sticky top-0 z-30">
       <button
         onClick={onMenuClick}
         className="p-2 -ml-2 rounded-lg hover:bg-sidebar-accent transition-colors"
-        aria-label="Open menu"
+        aria-label={t("a11y.openMenu")}
         data-testid="mobile-menu-button"
       >
         <Menu className="w-5 h-5" />
@@ -158,6 +179,7 @@ function MobileHeader({ onMenuClick }: { onMenuClick: () => void }) {
 }
 
 function MobileDrawer({ open, onClose }: { open: boolean; onClose: () => void }) {
+  const { t } = useI18n();
   // Lock body scroll when open
   useEffect(() => {
     if (open) {
@@ -180,7 +202,7 @@ function MobileDrawer({ open, onClose }: { open: boolean; onClose: () => void })
         <button
           onClick={onClose}
           className="absolute top-3 right-3 p-2 rounded-lg hover:bg-sidebar-accent transition-colors"
-          aria-label="Close menu"
+          aria-label={t("a11y.closeMenu")}
         >
           <X className="w-5 h-5" />
         </button>

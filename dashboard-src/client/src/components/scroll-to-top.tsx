@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { ArrowUp } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 
 interface ScrollToTopProps {
   scrollContainer?: HTMLElement | null;
@@ -7,6 +8,7 @@ interface ScrollToTopProps {
 
 export function ScrollToTop({ scrollContainer }: ScrollToTopProps) {
   const [visible, setVisible] = useState(false);
+  const { t } = useI18n();
 
   useEffect(() => {
     const target = scrollContainer || window;
@@ -38,7 +40,7 @@ export function ScrollToTop({ scrollContainer }: ScrollToTopProps) {
     <button
       onClick={handleClick}
       className="fixed bottom-4 right-4 z-40 p-3 rounded-full bg-primary text-primary-foreground shadow-lg hover:scale-105 active:scale-95 transition-transform"
-      aria-label="Scroll to top"
+      aria-label={t("a11y.scrollTop")}
       data-testid="scroll-to-top"
     >
       <ArrowUp className="w-5 h-5" />

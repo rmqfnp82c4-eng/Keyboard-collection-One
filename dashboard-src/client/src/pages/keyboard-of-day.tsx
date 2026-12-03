@@ -27,7 +27,7 @@ interface KB {
 }
 
 export default function KeyboardOfDay() {
-  const { t, locale } = useI18n();
+  const { t } = useI18n();
   const [mode, setMode] = useState<"daily" | "random">("daily");
   const [randomKb, setRandomKb] = useState<KB | null>(null);
   const [isSpinning, setIsSpinning] = useState(false);
@@ -58,10 +58,8 @@ export default function KeyboardOfDay() {
       queryClient.invalidateQueries({ queryKey: ["/api/keyboard-of-day"] });
       if (activeKb) setUsedIds((prev) => new Set(prev).add(activeKb.id));
       toast({
-        title: locale === "ru" ? "✅ Отмечено!" : "✅ Marked!",
-        description: locale === "ru"
-          ? `${activeKb?.name} используется сегодня`
-          : `${activeKb?.name} is your board today`,
+        title: t("toast.marked"),
+        description: activeKb ? t("toast.namedToday", { name: activeKb.name }) : t("toast.kbToday"),
       });
     },
   });
@@ -185,7 +183,7 @@ export default function KeyboardOfDay() {
                     data-testid="button-use-keyboard"
                   >
                     <Check className="w-4 h-4 mr-1.5" />
-                    {locale === "ru" ? "Используется сегодня" : "Used Today"}
+                    {t("kotd.usedToday")}
                   </Button>
                 ) : (
                   <Button
