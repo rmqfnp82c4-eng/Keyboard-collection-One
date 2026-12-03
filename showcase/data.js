@@ -2195,7 +2195,7 @@ window.COLLECTION = {
   {
    "id": 59,
    "name": "GMK Masterpiece R2",
-   "status": "gb",
+   "status": "in_box",
    "on": [],
    "cover": "boxes/59.jpg",
    "photos": [
@@ -2703,7 +2703,7 @@ window.COLLECTION = {
   {
    "id": 84,
    "name": "GMK Spark",
-   "status": "gb",
+   "status": "in_box",
    "on": [],
    "cover": "boxes/84.jpg",
    "photos": [
