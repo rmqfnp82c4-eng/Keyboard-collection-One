@@ -220,7 +220,7 @@ window.COLLECTION = {
    "switchType": "Cherry MX2A Black",
    "photoFolder": "F2-84",
    "status": "built",
-   "format": "75%",
+   "format": "TKL",
    "photos": [
     "../Photos/F2-84/Geon F2-84 (1).jpg",
     "../Photos/F2-84/Geon F2-84 (3).jpg",
@@ -321,7 +321,7 @@ window.COLLECTION = {
    "switchType": "Cherry MX2A Black",
    "photoFolder": "Linworks & TGR Dolice",
    "status": "built",
-   "format": "TKL",
+   "format": "Ergo/Alice",
    "photos": [
     "../Photos/Linworks & TGR Dolice/Linworks & TGR Dolice.jpg"
    ],
@@ -649,7 +649,7 @@ window.COLLECTION = {
    "switchType": "Gateron Type-R",
    "photoFolder": "KBDFans Pluto",
    "status": "built",
-   "format": "FRL TKL",
+   "format": "70%",
    "photos": [
     "../Photos/KBDFans Pluto/Pluto-1-3.jpg",
     "../Photos/KBDFans Pluto/Pluto-2-2.jpg",
@@ -738,7 +738,7 @@ window.COLLECTION = {
    "switchType": "Cherry MX2A Brown",
    "photoFolder": "W1-AT",
    "status": "built",
-   "format": "100%",
+   "format": "AT",
    "photos": [
     "../Photos/W1-AT/W1-AT.jpg"
    ],
@@ -1133,7 +1133,7 @@ window.COLLECTION = {
      "id": 17,
      "name": "Linworks & TGR Dolice",
      "switchType": "Cherry MX2A Black",
-     "format": "TKL"
+     "format": "Ergo/Alice"
     }
    ],
    "cover": "covers/17.jpg",
@@ -1423,7 +1423,7 @@ window.COLLECTION = {
      "id": 46,
      "name": "Geonworks W1-AT",
      "switchType": "Cherry MX2A Brown",
-     "format": "100%"
+     "format": "AT"
     }
    ],
    "cover": "covers/46.jpg",
@@ -1515,7 +1515,7 @@ window.COLLECTION = {
      "id": 11,
      "name": "Geonworks F2-84",
      "switchType": "Cherry MX2A Black",
-     "format": "75%"
+     "format": "TKL"
     }
    ],
    "cover": "covers/11.jpg",
@@ -2072,7 +2072,7 @@ window.COLLECTION = {
      "id": 39,
      "name": "KBDFans Pluto",
      "switchType": "Gateron Type-R",
-     "format": "FRL TKL"
+     "format": "70%"
     }
    ],
    "cover": "covers/39.jpg",
